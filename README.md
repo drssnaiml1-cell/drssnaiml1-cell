@@ -7,6 +7,7 @@
 <h3 align="center">Ph.D., PDF (AI), FARSC · Hyderabad, India · 75+ SCI/Scopus/IEEE Publications · 11+ Patents · 11 Books</h3>
 
 <p align="center">
+  <a href="https://drssnaiml1-cell.github.io/drssnaiml1-cell/"><img src="https://img.shields.io/badge/3D%20Portfolio-C9A227?style=for-the-badge&logo=threedotjs&logoColor=0B1F3A" alt="3D portfolio website"></a>
   <a href="https://www.algoprofessor.com"><img src="https://img.shields.io/badge/AlgoProfessor-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=C9A227" alt="AlgoProfessor website"></a>
   <a href="mailto:ceo@algoprofessor.com"><img src="https://img.shields.io/badge/Email-C9A227?style=for-the-badge&logo=maildotru&logoColor=0B1F3A" alt="Email"></a>
   <a href="https://github.com/drssnaiml1-cell/algolang"><img src="https://img.shields.io/badge/AlgoLang-C9A227?style=for-the-badge&logo=github&logoColor=0B1F3A" alt="AlgoLang"></a>

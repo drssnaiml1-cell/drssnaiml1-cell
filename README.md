@@ -62,13 +62,13 @@
 
 #### 🎓 Education
 
-He received his **M.Tech** in Computer Science and Engineering from Acharya Nagarjuna University, his **Ph.D.** in Computational Graph Machine Learning Algorithms from Dravidian University, and a **Post-Doctoral Fellowship** in AI & ML from Srinivas University.
+He holds a **Post-Doctoral Fellowship** in AI & ML from Srinivas University and two doctorates: a **Ph.D.** in Computational Graph Machine Learning Algorithms from Dravidian University and a **Ph.D.** in Computational Mathematics (Artificial Intelligence) from Capitol University (2008). He received his **M.Tech** in Computer Science and Engineering from Acharya Nagarjuna University.
 
 #### 🔬 Research & Innovation
 
 His research spans **agentic AI, trustworthy and explainable AI, graph machine learning, deep learning, natural language processing, reinforcement learning, quantum machine learning and AI security**. He designed **[AlgoLang](https://github.com/drssnaiml1-cell/algolang)**, an agent-native programming language in which every AI decision is checked, explained, signed and tested before deployment.
 
-He has published more than **75 research papers** in SCI, Scopus and IEEE-indexed journals, written **11 books** and has **11 published patents**. He also specializes in algorithmic options trading strategies for Nifty, Bank Nifty and equities.
+His work includes more than **75 research papers** in SCI, Scopus and IEEE-indexed journals, **11 books** and **11 published patents**. He also specializes in algorithmic options trading strategies for Nifty, Bank Nifty and equities.
 
 #### 📝 Editorial & Academic Service
 

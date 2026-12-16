@@ -52,7 +52,7 @@
 <!-- ============================ ABOUT ============================ -->
 ## 🧠 About Me
 
-<img align="right" src="assets/algoprofessor-logo.svg" width="240" alt="AlgoProfessor logo">
+<a href="https://www.algoprofessor.com/"><img align="right" src="assets/algoprofessor-logo.svg" width="240" alt="AlgoProfessor logo, opens www.algoprofessor.com"></a>
 
 ### 💡 Dr S Satyanarayana: research that ships as working software
 
@@ -62,10 +62,13 @@ role     : Founder, CEO & Chief Agentic AI Scientist @ AlgoProfessor
 research : Intl. Postdoc Co-Supervisor, NYUST & NKUST, Taiwan
 creator  : AlgoLang, ASTRA AI reference architecture
 location : Hyderabad, India 🇮🇳
+website  : https://www.algoprofessor.com/
 focus    : Agentic AI · Trustworthy AI · Graph ML · Quantum AI
 ```
 
 **Dr. S. Satyanarayana** is an Agentic AI scientist, educator, inventor and author. He is **Founder, CEO and Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)**, Hyderabad. His work centres on turning frontier AI research into systems people can trust.
+
+🌐 **Website:** [www.algoprofessor.com](https://www.algoprofessor.com/)
 
 <br clear="right">
 
@@ -353,6 +356,8 @@ timeline
 ### 👋 Open to research collaborations, university partnerships & enterprise AI projects
 
 > *"Research that does not ship is only half done. Build AI people can trust, then prove it."*
+
+🌐 **[www.algoprofessor.com](https://www.algoprofessor.com/)** &nbsp;·&nbsp; 📧 **[ceo@algoprofessor.com](mailto:ceo@algoprofessor.com)**
 
 <br>
 

@@ -62,11 +62,13 @@
 
 #### 🎓 Education
 
-Dr. Satyanarayana's academic training spans computational mathematics, graph-based machine learning and applied artificial intelligence.
+Dr. Satyanarayana's scholarship is grounded in advanced study across computational mathematics, graph-theoretic machine learning and artificial intelligence, pursued through two doctorates and a post-doctoral fellowship.
 
-He completed a **Post-Doctoral Fellowship in Artificial Intelligence and Machine Learning** at Srinivas University, Mangaluru (2024). His postdoctoral research presented an AI-based hybrid framework for the diagnosis of chronic kidney disease, built on DNN-POA and MS-TFN-EEFO models.
+He was a **Post-Doctoral Fellow in Artificial Intelligence and Machine Learning** at Srinivas University, Mangaluru (2024), where his research advanced a hybrid AI framework for the diagnosis of chronic kidney disease, founded on DNN-POA and MS-TFN-EEFO models.
 
-He holds two doctorates: a **Ph.D. in Computational Graph Machine Learning Algorithms** from Dravidian University, and a **Ph.D. in Computational Mathematics (Artificial Intelligence)** from Capitol University (2008). He also holds an **M.Tech in Computer Science and Engineering** from Acharya Nagarjuna University. This background in mathematics, graph algorithms and computing informs his current research in agentic, trustworthy and graph-based AI.
+He earned his **Ph.D. in Computational Graph Machine Learning Algorithms** from Dravidian University and his **Ph.D. in Computational Mathematics (Artificial Intelligence)** from Capitol University (2008). He also holds an **M.Tech in Computer Science and Engineering** from Acharya Nagarjuna University.
+
+This interdisciplinary foundation continues to shape his research and doctoral supervision, uniting mathematical rigour with the design of agentic, trustworthy and graph-based intelligent systems.
 
 #### 🔬 Research & Innovation
 

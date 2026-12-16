@@ -27,156 +27,8 @@
 
 ---
 
-## About Me
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-I am an **Agentic AI scientist and educator** who turns frontier AI research into systems people can trust.
-
-As **Founder, CEO & Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)** in Hyderabad, I lead research and product work on governed multi-agent AI. I designed **[AlgoLang](https://github.com/drssnaiml1-cell/algolang)**, an agent-native programming language in which every AI decision is checked, explained, signed and tested before it ships. I also created the **ASTRA** AI reference architecture.
-
-My research spans **agentic AI, trustworthy and explainable AI, graph machine learning, deep learning, quantum AI and AI security**. I mentor **56 Ph.D. and postdoctoral scholars**, including international postdoctoral co-supervision at **NYUST** and **NKUST** in Taiwan.
-
-</td>
-<td width="38%" valign="top">
-
-**At a glance**
-
-🎓 Ph.D., PDF (AI), FARSC<br>
-🌏 Intl. Postdoc Co-Supervisor, NYUST &amp; NKUST, Taiwan<br>
-📚 75+ SCI / Scopus / IEEE papers<br>
-💡 11+ published patents<br>
-📖 11 books<br>
-🧑‍🎓 56 scholars: 08 Ph.D., 38 int'l &amp; 10 national postdocs<br>
-⏳ 22 years in teaching & R&D<br>
-🧠 Creator of AlgoLang & ASTRA<br>
-📍 Hyderabad, India
-
-</td>
-</tr>
-</table>
-
----
-
-## Research Supervision
-
-<p align="center">
-  <img src="assets/research-supervision.svg?v=20261119b" alt="Research supervision: 08 Ph.D. research scholars, 38 international postdoctoral scholars (NYUST and NKUST, Taiwan), 10 national postdoctoral scholars, 56 scholars mentored. Research areas: Agentic AI, AI, AGI, ASI, Machine Learning, Deep Learning, NLP, Reinforcement Learning, Graph ML, Quantum ML, Post-Quantum Security, IoT and Cybersecurity, Precision Healthcare, Medical Imaging, Autonomous Systems, Precision Agriculture" width="100%">
-</p>
-
----
-
-## Fellowship & Memberships
-
-<table>
-<tr>
-<td width="55%" valign="middle">
-
-**Fellow of Association of Research Society in Computing (FARSC)**<br>
-Open Association of Research Society, USA
-
-**International Postdoctoral Research Co-Supervisor**<br>
-NYUST (YunTech), ICSL &amp; NKUST, Research Institute of IoT Cybersecurity, Taiwan
-
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/farsc-membership-card.png?v=20261119b" alt="FARSC membership card, Open Association of Research Society, issued to Satyanarayana Sanakkayala" width="100%">
-</td>
-</tr>
-</table>
-
----
-
-## What I Build
-
-| Domain | What I Do |
-|:--|:--|
-| **Agentic AI** | Multi-agent systems with policies, human oversight and signed audit trails |
-| **Programming languages** | [AlgoLang](https://github.com/drssnaiml1-cell/algolang): an agent-native language, compiler and runtime |
-| **Trustworthy AI** | Fairness and robustness testing, explainability, AI system cards, evidence packs |
-| **LLM & SLM systems** | RAG, model cascades, graph optimisation of large and small models |
-| **Graph ML & Deep Learning** | Graph neural networks, medical imaging, time-series forecasting |
-| **Quantum AI** | QAOA optimisation, quantum circuits, quantum-safe security |
-| **Quant finance** | Algorithmic trading research, backtesting and risk controls |
-
----
-
-## Featured Project: AlgoLang
-
-<p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="https://raw.githubusercontent.com/drssnaiml1-cell/algolang/main/docs/images/algolang-hero.svg" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang/releases/latest"><img src="https://img.shields.io/github/v/release/drssnaiml1-cell/algolang?style=for-the-badge&color=C9A227&label=AlgoLang" alt="AlgoLang release"></a>
-  <a href="https://github.com/drssnaiml1-cell/algolang/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/drssnaiml1-cell/algolang/ci.yml?style=for-the-badge&label=CI" alt="CI status"></a>
-  <a href="https://github.com/drssnaiml1-cell/algolang/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-0B1F3A?style=for-the-badge" alt="Apache 2.0"></a>
-</p>
-
-<p align="center"><b>Write AI systems as agents, not functions.</b><br>
-AlgoLang compiles governed multi-agent programs in which every decision is <b>checked, explained, signed and tested</b> before it ships.</p>
-
-<p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="assets/algolang-features.svg" alt="AlgoLang features: agents not functions, confidence built in, safe by compilation, real-time events, trustworthy AI, fairness tests, signed accountability, ready at scale" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang"><b>Explore AlgoLang →</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/drssnaiml1-cell/algolang/releases/latest"><b>Latest release</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/drssnaiml1-cell/algolang/tree/main/enterprise-apps"><b>22 applications</b></a>
-</p>
-
-<details>
-<summary><b>22 applications built in AlgoLang</b> (click to expand)</summary>
-<br>
-
-| Domain | Application |
-|:--|:--|
-| Insurance · Healthcare · Banking · Education | Claims Operations · Hospital Care · Bank Credit & KYC · Admissions & OBE |
-| Cybersecurity · Logistics · Government · Legal | SOC Incident Command · Supply Chain Tower · Citizen Services · Contract Desk |
-| Capital markets · Quantum · AI platform | Algo Trading Desk · Quantum Optimization Lab · AlgoGraph™ LLM & SLM Optimizer |
-| Machine learning · Reinforcement learning · XAI | Model Factory · RL Control Room · XAI Audit Studio |
-| NLP · Indian languages · Digital health | Document Intelligence · Bharat Bhasha Desk · Remote Monitoring |
-| Biology · Engineering · Smart cities · Transport | Network Biology Lab · Predictive Maintenance · City Operations · Transport Optimizer |
-| Quantum AI | AlgoQ Quantum AI Lab (VQE, kernels, hardware backends) |
-
-</details>
-
----
-
-## Research & Publications
-
-| | |
-|:--|:--|
-| **Publications** | 75+ SCI / Scopus / IEEE journal and conference papers |
-| **Patents** | 11+ published patents |
-| **Books** | 11 books |
-| **Research areas** | Agentic AI · AI · AGI · ASI · Machine Learning · Deep Learning · NLP · Reinforcement Learning · Graph ML · Quantum ML · Post-Quantum Security · IoT & Cybersecurity · Precision Healthcare · Medical Imaging · Autonomous Systems · Precision Agriculture |
-
----
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,anaconda,cpp,java,r,latex&perline=9" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, C++, Java, R, LaTeX"><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,docker,kubernetes,aws,gcp,azure,linux&perline=9" alt="FastAPI, Flask, React, Docker, Kubernetes, AWS, Google Cloud, Azure, Linux"><br>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,mysql,postgres,mongodb,redis,html&perline=9" alt="Git, GitHub, GitHub Actions, VS Code, MySQL, PostgreSQL, MongoDB, Redis, HTML">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-agents-C9A227?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/MCP-tools-0B1F3A?style=flat-square" alt="MCP">
-  <img src="https://img.shields.io/badge/LangChain-RAG-0B1F3A?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Hugging%20Face-models-C9A227?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Qiskit-quantum-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="Qiskit">
-  <img src="https://img.shields.io/badge/PyG-graph%20ML-0B1F3A?style=flat-square&logo=pyg&logoColor=white" alt="PyTorch Geometric">
-</p>
-
----
-
-## GitHub Activity
+<!-- ============================ GITHUB OVERVIEW ============================ -->
+## 📊 GitHub Overview
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg" alt="GitHub stats" width="48%">
@@ -197,14 +49,314 @@ AlgoLang compiles governed multi-agent programs in which every decision is <b>ch
 
 ---
 
-<p align="center">
-  <i>"Research that does not ship is only half done. Build AI people can trust, then prove it."</i>
-</p>
+<!-- ============================ ABOUT ============================ -->
+## 🧠 About Me
+
+<img align="right" src="assets/algoprofessor-logo.svg" width="240" alt="AlgoProfessor logo">
+
+### 💡 Dr S Satyanarayana: research that ships as working software
+
+```yaml
+name     : Dr S Satyanarayana, Ph.D., PDF (AI), FARSC
+role     : Founder, CEO & Chief Agentic AI Scientist @ AlgoProfessor
+research : Intl. Postdoc Co-Supervisor, NYUST & NKUST, Taiwan
+creator  : AlgoLang, ASTRA AI reference architecture
+location : Hyderabad, India 🇮🇳
+focus    : Agentic AI · Trustworthy AI · Graph ML · Quantum AI
+```
+
+- 🚀 &nbsp; Designed **[AlgoLang](https://github.com/drssnaiml1-cell/algolang)**, an agent-native language with **22 applications** built in it
+- 🏗️ &nbsp; Created **ASTRA**, an AI reference architecture
+- 🧑‍🎓 &nbsp; Mentor **56 scholars**: 08 Ph.D., 38 international and 10 national postdoctoral
+- 📚 &nbsp; Published **75+ SCI / Scopus / IEEE papers**, **11+ patents** and **11 books**
+- ⏳ &nbsp; **22 years** in teaching and R&D
+
+<br clear="right">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/📍_Hyderabad_·_India-0B1F3A?style=flat-square" alt="📍 Hyderabad · India">
+<img src="https://img.shields.io/badge/🎓_Ph.D._·_PDF_(AI)_·_FARSC-C9A227?style=flat-square" alt="🎓 Ph.D. · PDF (AI) · FARSC">
+<img src="https://img.shields.io/badge/💼_Founder_%26_CEO_·_AlgoProfessor-0B1F3A?style=flat-square" alt="💼 Founder &amp; CEO · AlgoProfessor">
+<img src="https://img.shields.io/badge/🤝_Open_to_Research_Collaboration-C9A227?style=flat-square" alt="🤝 Open to Research Collaboration">
+
+</div>
+
+---
+
+<!-- ============================ TECH STACK ============================ -->
+## ⚡ Tech Stack
+
+<div align="center">
+
+**🤖 Agentic AI & LLMs**
+
+<img src="https://img.shields.io/badge/AlgoLang-C9A227?style=for-the-badge" alt="AlgoLang">
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+
+**🧠 Machine Learning, Graph & Quantum**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/PyG-3C2179?style=for-the-badge&logo=pyg&logoColor=white" alt="PyG">
+<img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit">
+
+**💻 Languages**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX">
+
+**⚙️ Backend & Cloud**
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure">
+
+**🗄️ Databases**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+
+**🛠️ Tools & DevOps**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda">
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code">
+
+</div>
+
+<details>
+<summary><b>What I build with it</b> (click to expand)</summary>
+<br>
+
+| Domain | What I Do |
+|:--|:--|
+| **Agentic AI** | Multi-agent systems with policies, human oversight and signed audit trails |
+| **Programming languages** | [AlgoLang](https://github.com/drssnaiml1-cell/algolang): an agent-native language, compiler and runtime |
+| **Trustworthy AI** | Fairness and robustness testing, explainability, AI system cards, evidence packs |
+| **LLM & SLM systems** | RAG, model cascades, graph optimisation of large and small models |
+| **Graph ML & Deep Learning** | Graph neural networks, medical imaging, time-series forecasting |
+| **Quantum AI** | QAOA optimisation, quantum circuits, quantum-safe security |
+| **Quant finance** | Algorithmic trading research, backtesting and risk controls |
+
+</details>
+
+---
+
+<!-- ============================ EXPERIENCE ============================ -->
+## 💼 Roles & Milestones
+
+<div align="center">
+
+| | Role | Organisation |
+|:--:|:-----|:--------|
+| 🚀 | **Founder, CEO & Chief Agentic AI Scientist** | [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com), Hyderabad |
+| 🌏 | **International Postdoctoral Research Co-Supervisor** | NYUST (YunTech), ICSL, Taiwan |
+| 🛡️ | **International Postdoctoral Research Co-Supervisor** | NKUST, Research Institute of IoT Cybersecurity, Taiwan |
+| 🏅 | **Fellow (FARSC)** | Association of Research Society in Computing, Open Association of Research Society, USA |
+
+</div>
+
+```mermaid
+timeline
+    title Open-source milestones, 2026
+    11 Nov : AlgoLang 1.0
+    19 Nov : AlgoLang 1.4 AlgoOnto : Enterprise AI Curriculum
+    25 Nov : AI Scientist Programme
+    02 Dec : SFHEP-2026 Policy Framework
+    06 Dec : 30-Day Algo Trading
+    15 Dec : AlgoLang 1.5 AlgoVision
+```
+
+---
+
+<!-- ============================ PROJECTS ============================ -->
+## 🚀 Featured Projects
 
 <p align="center">
-  <b>AlgoProfessor AI R&amp;D Solutions</b> · Hyderabad, India · <a href="https://www.algoprofessor.com">www.algoprofessor.com</a> · <a href="mailto:ceo@algoprofessor.com">ceo@algoprofessor.com</a>
+  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="https://raw.githubusercontent.com/drssnaiml1-cell/algolang/main/docs/images/algolang-hero.svg" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
 </p>
 
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧠 <a href="https://github.com/drssnaiml1-cell/algolang">AlgoLang</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_v1.5.0_·_22_Applications-C9A227?style=flat-square" alt="★ v1.5.0 · 22 Applications"></div>
+      <br>
+      <p>Agent-native programming language. Every unit of work is an agent with a role, a goal, tools, a model and a policy, and every decision is checked, explained, signed and tested before it ships.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Compiler-0B1F3A?style=flat-square" alt="Compiler">
+        <img src="https://img.shields.io/badge/Agentic_AI-C9A227?style=flat-square" alt="Agentic AI">
+        <img src="https://img.shields.io/badge/Trustworthy_AI-0B1F3A?style=flat-square" alt="Trustworthy AI">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📈 <a href="https://github.com/drssnaiml1-cell/30-Day-Multi-Asset-Algorithmic-Trading">30-Day Algo Trading</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_75_Live_Hours_·_10_Projects-C9A227?style=flat-square" alt="★ 75 Live Hours · 10 Projects"></div>
+      <br>
+      <p>Foundation to live trading across equity, options, currency, commodities and crypto, in Indian and international markets. Real market data in every task and one GitHub push a day. Educational only, not investment advice.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-0B1F3A?style=flat-square" alt="Python">
+        <img src="https://img.shields.io/badge/Backtesting-C9A227?style=flat-square" alt="Backtesting">
+        <img src="https://img.shields.io/badge/Risk_Controls-0B1F3A?style=flat-square" alt="Risk Controls">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 <a href="https://github.com/drssnaiml1-cell/enterprise-ai-syllabus">Enterprise AI Curriculum</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_21_Courses_·_4_Tracks-C9A227?style=flat-square" alt="★ 21 Courses · 4 Tracks"></div>
+      <br>
+      <p>Industry-aligned curriculum for universities. Each course has five units, eight labs, outcomes mapped to Bloom levels and an enterprise capstone. Comes with a syllabus book, slides and a 3D website.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/OBE-0B1F3A?style=flat-square" alt="OBE">
+        <img src="https://img.shields.io/badge/Forward_Deployed_Engineering-C9A227?style=flat-square" alt="Forward Deployed Engineering">
+        <img src="https://img.shields.io/badge/LaTeX-0B1F3A?style=flat-square" alt="LaTeX">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏛️ <a href="https://github.com/drssnaiml1-cell/algoprofessor-SFHEP_2026_Policy_Framework">SFHEP-2026 Policy Framework</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_50--Page_Policy_Document-C9A227?style=flat-square" alt="★ 50-Page Policy Document"></div>
+      <br>
+      <p>Model policy framework for skill-first higher education. It joins four policies, a teaching mechanism and a curriculum method into one system, aligned with NEP 2020 and NBA/NAAC outcome-based education.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/NEP_2020-0B1F3A?style=flat-square" alt="NEP 2020">
+        <img src="https://img.shields.io/badge/Education_Policy-C9A227?style=flat-square" alt="Education Policy">
+        <img src="https://img.shields.io/badge/Governance-0B1F3A?style=flat-square" alt="Governance">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🔬 <a href="https://github.com/drssnaiml1-cell/algoprofessor-ai-scientist">AI Scientist Programme</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_6_Sundays_·_6_Projects_·_30_Datasets-C9A227?style=flat-square" alt="★ 6 Sundays · 6 Projects · 30 Datasets"></div>
+      <br>
+      <p>Hands-on Sunday programme: two hours of teaching and three hours of real-time project work each week, ending in a deployed capstone and a Demo Day. Session recordings are on YouTube.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Deep_Learning-0B1F3A?style=flat-square" alt="Deep Learning">
+        <img src="https://img.shields.io/badge/LLMs-C9A227?style=flat-square" alt="LLMs">
+        <img src="https://img.shields.io/badge/Notebooks-0B1F3A?style=flat-square" alt="Notebooks">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📝 <a href="https://github.com/drssnaiml1-cell/algoprofessor-q1-research">Q1 Research</a></h3>
+      <div align="center"><img src="https://img.shields.io/badge/★_12--Day_Paper_Writing_Training-C9A227?style=flat-square" alt="★ 12-Day Paper Writing Training"></div>
+      <br>
+      <p>Training and supervised multimodal projects for researchers aiming at Q1 SCI journals. Mentors review each section as it is written, and author order follows logged contribution.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Research_Writing-0B1F3A?style=flat-square" alt="Research Writing">
+        <img src="https://img.shields.io/badge/Multimodal_AI-C9A227?style=flat-square" alt="Multimodal AI">
+        <img src="https://img.shields.io/badge/Mentoring-0B1F3A?style=flat-square" alt="Mentoring">
+      </p>
+    </td>
+  </tr>
+</table>
+</div>
+
+<details>
+<summary><b>22 applications built in AlgoLang</b> (click to expand)</summary>
+<br>
+
+| Domain | Application |
+|:--|:--|
+| Insurance · Healthcare · Banking · Education | Claims Operations · Hospital Care · Bank Credit & KYC · Admissions & OBE |
+| Cybersecurity · Logistics · Government · Legal | SOC Incident Command · Supply Chain Tower · Citizen Services · Contract Desk |
+| Capital markets · Quantum · AI platform | Algo Trading Desk · Quantum Optimization Lab · AlgoGraph™ LLM & SLM Optimizer |
+| Machine learning · Reinforcement learning · XAI | Model Factory · RL Control Room · XAI Audit Studio |
+| NLP · Indian languages · Digital health | Document Intelligence · Bharat Bhasha Desk · Remote Monitoring |
+| Biology · Engineering · Smart cities · Transport | Network Biology Lab · Predictive Maintenance · City Operations · Transport Optimizer |
+| Quantum AI | AlgoQ Quantum AI Lab (VQE, kernels, hardware backends) |
+</details>
+
+---
+
+<!-- ============================ RESEARCH ============================ -->
+## 📈 Research & Supervision
+
 <p align="center">
-  <img src="assets/footer.svg" alt="" width="100%">
+  <img src="assets/research-supervision.svg?v=20261119b" alt="Research supervision: 08 Ph.D. research scholars, 38 international postdoctoral scholars (NYUST and NKUST, Taiwan), 10 national postdoctoral scholars, 56 scholars mentored. Research areas: Agentic AI, AI, AGI, ASI, Machine Learning, Deep Learning, NLP, Reinforcement Learning, Graph ML, Quantum ML, Post-Quantum Security, IoT and Cybersecurity, Precision Healthcare, Medical Imaging, Autonomous Systems, Precision Agriculture" width="100%">
 </p>
+
+<div align="center">
+
+| | Output | Count |
+|:--:|:-----------|:----:|
+| 📚 | **SCI / Scopus / IEEE journal and conference papers** | 75+ |
+| 💡 | **Published patents** | 11+ |
+| 📖 | **Books** | 11 |
+| 🧑‍🎓 | **Ph.D. and postdoctoral scholars mentored** | 56 |
+
+</div>
+
+---
+
+<!-- ============================ FELLOWSHIP ============================ -->
+## 🎓 Credentials & Fellowship
+
+<table>
+<tr>
+<td width="55%" valign="middle">
+
+| | Credential |
+|:--:|:--|
+| 🎓 | **Ph.D.** |
+| 🧠 | **PDF (AI)**, postdoctoral fellowship |
+| 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
+
+</td>
+<td width="45%" align="center" valign="middle">
+  <img src="assets/farsc-membership-card.png?v=20261119b" alt="FARSC membership card, Open Association of Research Society, issued to Satyanarayana Sanakkayala" width="100%">
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ============================ CONNECT ============================ -->
+## 🤝 Let's Connect
+
+<div align="center">
+
+### 👋 Open to research collaborations, university partnerships & enterprise AI projects
+
+> *"Research that does not ship is only half done. Build AI people can trust, then prove it."*
+
+<br>
+
+<a href="https://www.linkedin.com/in/algoprofessor-aiml-90a1732a9/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+&nbsp;
+<a href="mailto:ceo@algoprofessor.com"><img src="https://img.shields.io/badge/Send_a_Mail-C9A227?style=for-the-badge&logo=maildotru&logoColor=0B1F3A" alt="Send a Mail"></a>
+&nbsp;
+<a href="https://www.algoprofessor.com"><img src="https://img.shields.io/badge/Visit_AlgoProfessor-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=C9A227" alt="Visit AlgoProfessor"></a>
+&nbsp;
+<a href="https://drssnaiml1-cell.github.io/drssnaiml1-cell/"><img src="https://img.shields.io/badge/View_3D_Portfolio-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="View 3D Portfolio"></a>
+
+</div>
+
+---
+
+<div align="center">
+
+**⭐ Star the repos you find useful. It helps other researchers find them.**
+
+<img src="assets/footer.svg" alt="" width="100%">
+
+</div>

@@ -102,6 +102,97 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
 
+**🛡️ Trustworthy AI: Explainability & Fairness**
+
+<img src="https://img.shields.io/badge/SHAP-8F6E14?style=for-the-badge" alt="SHAP">
+<img src="https://img.shields.io/badge/LIME-8F6E14?style=for-the-badge" alt="LIME">
+<img src="https://img.shields.io/badge/Captum-8F6E14?style=for-the-badge" alt="Captum">
+<img src="https://img.shields.io/badge/InterpretML-8F6E14?style=for-the-badge" alt="InterpretML">
+<img src="https://img.shields.io/badge/Alibi-8F6E14?style=for-the-badge" alt="Alibi">
+<img src="https://img.shields.io/badge/Fairlearn-8F6E14?style=for-the-badge" alt="Fairlearn">
+<img src="https://img.shields.io/badge/AIF360-8F6E14?style=for-the-badge" alt="AIF360">
+
+**🔐 Trustworthy AI: Safety, Privacy & Monitoring**
+
+<img src="https://img.shields.io/badge/PyRIT-1D5A7A?style=for-the-badge" alt="PyRIT">
+<img src="https://img.shields.io/badge/garak-1D5A7A?style=for-the-badge" alt="garak">
+<img src="https://img.shields.io/badge/NeMo_Guardrails-1D5A7A?style=for-the-badge" alt="NeMo Guardrails">
+<img src="https://img.shields.io/badge/Guardrails_AI-1D5A7A?style=for-the-badge" alt="Guardrails AI">
+<img src="https://img.shields.io/badge/Llama_Guard-1D5A7A?style=for-the-badge" alt="Llama Guard">
+<img src="https://img.shields.io/badge/Adversarial_Robustness_Toolbox-1D5A7A?style=for-the-badge" alt="Adversarial Robustness Toolbox">
+<img src="https://img.shields.io/badge/Presidio-1D5A7A?style=for-the-badge" alt="Presidio">
+<img src="https://img.shields.io/badge/Opacus-1D5A7A?style=for-the-badge" alt="Opacus">
+<img src="https://img.shields.io/badge/Evidently_AI-1D5A7A?style=for-the-badge" alt="Evidently AI">
+
+**🧭 Forward Deployed Engineering (FDE): Data & Integration**
+
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka">
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark">
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow">
+<img src="https://img.shields.io/badge/dbt-C2410C?style=for-the-badge" alt="dbt">
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake">
+<img src="https://img.shields.io/badge/Palantir-101113?style=for-the-badge&logo=palantir&logoColor=white" alt="Palantir">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+
+**🚢 Forward Deployed Engineering (FDE): Deploy & Observe**
+
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus">
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
+<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio">
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+
+**✨ Modern AI: Foundation Models**
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama">
+<img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI">
+<img src="https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen">
+
+**🕸️ Modern AI: Agent Frameworks & Coding Assistants**
+
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI">
+<img src="https://img.shields.io/badge/AutoGen-0B1F3A?style=for-the-badge" alt="AutoGen">
+<img src="https://img.shields.io/badge/LlamaIndex-6D28D9?style=for-the-badge" alt="LlamaIndex">
+<img src="https://img.shields.io/badge/DSPy-1D5A7A?style=for-the-badge" alt="DSPy">
+<img src="https://img.shields.io/badge/Semantic_Kernel-5C2D91?style=for-the-badge" alt="Semantic Kernel">
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code">
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+
+**🔎 Modern AI: RAG, Vector & Graph Databases**
+
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS">
+<img src="https://img.shields.io/badge/Chroma-8F6E14?style=for-the-badge" alt="Chroma">
+<img src="https://img.shields.io/badge/Pinecone-1C17FF?style=for-the-badge" alt="Pinecone">
+<img src="https://img.shields.io/badge/Weaviate-15803D?style=for-the-badge" alt="Weaviate">
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant">
+<img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white" alt="Milvus">
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector">
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
+
+**📊 Modern AI: Serving, Fine-Tuning & LLMOps**
+
+<img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logo=vllm&logoColor=white" alt="vLLM">
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+<img src="https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white" alt="Ray">
+<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
+<img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="TensorRT">
+<img src="https://img.shields.io/badge/PEFT-8F6E14?style=for-the-badge" alt="PEFT">
+<img src="https://img.shields.io/badge/Unsloth-15803D?style=for-the-badge" alt="Unsloth">
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow">
+<img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="Weights &amp; Biases">
+<img src="https://img.shields.io/badge/Langfuse-0B1F3A?style=for-the-badge" alt="Langfuse">
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith">
+<img src="https://img.shields.io/badge/RAGAS-1D5A7A?style=for-the-badge" alt="RAGAS">
+<img src="https://img.shields.io/badge/DeepEval-6D28D9?style=for-the-badge" alt="DeepEval">
+
 **🧠 Machine Learning, Graph & Quantum**
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">

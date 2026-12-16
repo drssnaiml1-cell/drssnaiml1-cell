@@ -201,6 +201,71 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/PyG-3C2179?style=for-the-badge&logo=pyg&logoColor=white" alt="PyG">
 <img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit">
 
+**👁️ Computer Vision: Detection, Segmentation & Multimodal**
+
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO">
+<img src="https://img.shields.io/badge/Detectron2-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Detectron2">
+<img src="https://img.shields.io/badge/MMDetection-1D5A7A?style=for-the-badge" alt="MMDetection">
+<img src="https://img.shields.io/badge/Segment_Anything_(SAM)-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Segment Anything (SAM)">
+<img src="https://img.shields.io/badge/CLIP-412991?style=for-the-badge" alt="CLIP">
+<img src="https://img.shields.io/badge/TorchVision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="TorchVision">
+<img src="https://img.shields.io/badge/timm-8F6E14?style=for-the-badge" alt="timm">
+<img src="https://img.shields.io/badge/MONAI-15803D?style=for-the-badge" alt="MONAI">
+
+**🎯 Computer Vision: Data, OCR, 3D & Edge**
+
+<img src="https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" alt="Roboflow">
+<img src="https://img.shields.io/badge/CVAT-0B1F3A?style=for-the-badge" alt="CVAT">
+<img src="https://img.shields.io/badge/Label_Studio-C2410C?style=for-the-badge" alt="Label Studio">
+<img src="https://img.shields.io/badge/Tesseract_OCR-1D5A7A?style=for-the-badge" alt="Tesseract OCR">
+<img src="https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge&logo=paddlepaddle&logoColor=white" alt="PaddleOCR">
+<img src="https://img.shields.io/badge/scikit--image-B45309?style=for-the-badge" alt="scikit-image">
+<img src="https://img.shields.io/badge/Kornia-8F6E14?style=for-the-badge" alt="Kornia">
+<img src="https://img.shields.io/badge/Open3D-0F766E?style=for-the-badge" alt="Open3D">
+<img src="https://img.shields.io/badge/OpenVINO-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="OpenVINO">
+<img src="https://img.shields.io/badge/NVIDIA_DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA DeepStream">
+
+**🔥 Deep Learning: Frameworks & Training**
+
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+<img src="https://img.shields.io/badge/JAX-1D5A7A?style=for-the-badge" alt="JAX">
+<img src="https://img.shields.io/badge/PyTorch_Lightning-792EE5?style=for-the-badge&logo=lightning&logoColor=white" alt="PyTorch Lightning">
+<img src="https://img.shields.io/badge/HF_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HF Transformers">
+<img src="https://img.shields.io/badge/HF_Accelerate-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HF Accelerate">
+<img src="https://img.shields.io/badge/Diffusers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Diffusers">
+<img src="https://img.shields.io/badge/DeepSpeed-0B1F3A?style=for-the-badge" alt="DeepSpeed">
+<img src="https://img.shields.io/badge/PyTorch_FSDP-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch FSDP">
+
+**🚀 Deep Learning: Tuning, Explainability & Inference**
+
+<img src="https://img.shields.io/badge/Optuna-002C76?style=for-the-badge&logo=optuna&logoColor=white" alt="Optuna">
+<img src="https://img.shields.io/badge/TensorBoard-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorBoard">
+<img src="https://img.shields.io/badge/Grad--CAM-8F6E14?style=for-the-badge" alt="Grad-CAM">
+<img src="https://img.shields.io/badge/NVIDIA_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA CUDA">
+<img src="https://img.shields.io/badge/Triton_Inference_Server-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Triton Inference Server">
+<img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Lite">
+
+**🎮 Reinforcement Learning: Algorithms & Libraries**
+
+<img src="https://img.shields.io/badge/Stable--Baselines3-8F6E14?style=for-the-badge" alt="Stable-Baselines3">
+<img src="https://img.shields.io/badge/Ray_RLlib-028CF0?style=for-the-badge&logo=ray&logoColor=white" alt="Ray RLlib">
+<img src="https://img.shields.io/badge/CleanRL-1D5A7A?style=for-the-badge" alt="CleanRL">
+<img src="https://img.shields.io/badge/TorchRL-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="TorchRL">
+<img src="https://img.shields.io/badge/Tianshou-0B1F3A?style=for-the-badge" alt="Tianshou">
+<img src="https://img.shields.io/badge/TRL_(RLHF)-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="TRL (RLHF)">
+<img src="https://img.shields.io/badge/d3rlpy-0F766E?style=for-the-badge" alt="d3rlpy">
+
+**🤖 Reinforcement Learning: Environments & Simulation**
+
+<img src="https://img.shields.io/badge/Gymnasium-0081A5?style=for-the-badge&logo=openaigym&logoColor=white" alt="Gymnasium">
+<img src="https://img.shields.io/badge/PettingZoo-8F6E14?style=for-the-badge" alt="PettingZoo">
+<img src="https://img.shields.io/badge/MuJoCo-4285F4?style=for-the-badge&logo=deepmind&logoColor=white" alt="MuJoCo">
+<img src="https://img.shields.io/badge/NVIDIA_Isaac_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Isaac Lab">
+<img src="https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Isaac Sim">
+<img src="https://img.shields.io/badge/Unity_ML--Agents-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity ML-Agents">
+<img src="https://img.shields.io/badge/PyBullet-1D5A7A?style=for-the-badge" alt="PyBullet">
+
 **💻 Languages**
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">

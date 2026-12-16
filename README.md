@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/impact.svg?v=20261216" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 22 AI applications built in AlgoLang" width="100%">
+  <img src="assets/impact.svg?v=20261216c" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 22 AI applications built in AlgoLang" width="100%">
 </p>
 
 ---
@@ -31,12 +31,12 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg?v=20261216" alt="GitHub stats" width="48%">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg?v=20261216" alt="Top languages" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg?v=20261216c" alt="GitHub stats" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg?v=20261216c" alt="Top languages" width="48%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=drssnaiml1-cell&background=FFFFFF&border=DDE3EA&border_radius=14&ring=F07F00&fire=FF9933&currStreakLabel=E07B00&sideLabels=0B1F3A&currStreakNum=0B1F3A&sideNums=138808&dates=475569&stroke=DDE3EA" alt="Contribution streak" width="70%">
+  <img src="https://streak-stats.demolab.com?user=drssnaiml1-cell&background=FDFAF3&border=E3D3A3&border_radius=14&ring=B8932E&fire=A8811C&currStreakLabel=A8811C&sideLabels=0B1F3A&currStreakNum=0B1F3A&sideNums=9C7A1E&dates=475569&stroke=E3D3A3" alt="Contribution streak" width="70%">
 </p>
 
 <p align="center">
@@ -191,7 +191,7 @@ timeline
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="https://raw.githubusercontent.com/drssnaiml1-cell/algolang/main/docs/images/algolang-hero.svg" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
+  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="assets/algolang-hero-light.svg?v=20261216c" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
 </p>
 
 <div align="center">
@@ -357,6 +357,6 @@ timeline
 
 **⭐ Star the repos you find useful. It helps other researchers find them.**
 
-<img src="assets/footer.svg" alt="" width="100%">
+<img src="assets/footer.svg?v=20261216c" alt="" width="100%">
 
 </div>

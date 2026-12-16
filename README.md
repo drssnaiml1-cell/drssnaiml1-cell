@@ -65,13 +65,27 @@ location : Hyderabad, India 🇮🇳
 focus    : Agentic AI · Trustworthy AI · Graph ML · Quantum AI
 ```
 
-- 🚀 &nbsp; Designed **[AlgoLang](https://github.com/drssnaiml1-cell/algolang)**, an agent-native language with **22 applications** built in it
-- 🏗️ &nbsp; Created **ASTRA**, an AI reference architecture
-- 🧑‍🎓 &nbsp; Mentor **56 scholars**: 08 Ph.D., 38 international and 10 national postdoctoral
-- 📚 &nbsp; Published **75+ SCI / Scopus / IEEE papers**, **11+ patents** and **11 books**
-- ⏳ &nbsp; **22 years** in teaching and R&D
+**Dr. S. Satyanarayana** is an Agentic AI scientist, educator, inventor and author. He is **Founder, CEO and Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)**, Hyderabad. His work centres on turning frontier AI research into systems people can trust.
 
 <br clear="right">
+
+#### 🎓 Education
+
+He received his **M.Tech** in Computer Science and Engineering from Acharya Nagarjuna University, his **Ph.D.** in Computational Graph Machine Learning Algorithms from Dravidian University, and a **Post-Doctoral Fellowship** in AI & ML from Srinivas University.
+
+#### 🔬 Research & Innovation
+
+His research spans **agentic AI, trustworthy and explainable AI, graph machine learning, deep learning, natural language processing, reinforcement learning, quantum machine learning and AI security**. He designed **[AlgoLang](https://github.com/drssnaiml1-cell/algolang)**, an agent-native programming language in which every AI decision is checked, explained, signed and tested before deployment.
+
+He has published more than **75 research papers** in SCI, Scopus and IEEE-indexed journals, written **11 books** and has **11 published patents**. He also specializes in algorithmic options trading strategies for Nifty, Bank Nifty and equities.
+
+#### 📝 Editorial & Academic Service
+
+He serves as Editor-in-Chief and Associate Editor of several international journals. He has examined Ph.D. theses for Indian universities and reviewed a DST-SERB EMR project at IISc Bangalore. He is a **Fellow of the Association of Research Society in Computing (FARSC)**.
+
+#### 🌏 Mentoring the Next Generation
+
+He is equally committed to developing the next generation of researchers. He currently guides **56 research scholars** at leading national and international universities: **8 Ph.D. scholars and 48 postdoctoral researchers**. He also serves as an **International Postdoctoral Research Co-Supervisor at NYUST and NKUST, Taiwan**.
 
 <div align="center">
 
@@ -317,8 +331,9 @@ timeline
 
 | | Credential |
 |:--:|:--|
-| 🎓 | **Ph.D.** |
-| 🧠 | **PDF (AI)**, postdoctoral fellowship |
+| 🧠 | **Post-Doctoral Fellowship**, AI & ML, Srinivas University |
+| 🎓 | **Ph.D.**, Computational Graph Machine Learning Algorithms, Dravidian University |
+| 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
 | 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
 
 </td>

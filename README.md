@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/impact.svg?v=20261216c" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 22 AI applications built in AlgoLang" width="100%">
+  <img src="assets/impact.svg?v=20261216d" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 22 AI applications built in AlgoLang" width="100%">
 </p>
 
 ---
@@ -31,8 +31,8 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg?v=20261216c" alt="GitHub stats" width="48%">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg?v=20261216c" alt="Top languages" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg?v=20261216d" alt="GitHub stats" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg?v=20261216d" alt="Top languages" width="48%">
 </p>
 
 <p align="center">
@@ -52,25 +52,13 @@
 <!-- ============================ ABOUT ============================ -->
 ## 🧠 About Me
 
-<a href="https://www.algoprofessor.com/"><img align="right" src="assets/algoprofessor-logo.svg" width="240" alt="AlgoProfessor logo, opens www.algoprofessor.com"></a>
-
-### 💡 Dr S Satyanarayana: research that ships as working software
-
-```yaml
-name     : Dr S Satyanarayana, Ph.D., PDF (AI), FARSC
-role     : Founder, CEO & Chief Agentic AI Scientist @ AlgoProfessor
-research : Intl. Postdoc Co-Supervisor, NYUST & NKUST, Taiwan
-creator  : AlgoLang, ASTRA AI reference architecture
-location : Hyderabad, India 🇮🇳
-website  : https://www.algoprofessor.com/
-focus    : Agentic AI · Trustworthy AI · Graph ML · Quantum AI
-```
+<p align="center">
+  <a href="https://www.algoprofessor.com/"><img src="assets/about.svg?v=20261216d" alt="Dr S Satyanarayana, Ph.D., PDF (AI), FARSC. Founder, CEO and Chief Agentic AI Scientist, AlgoProfessor. International Postdoctoral Co-Supervisor, NYUST and NKUST, Taiwan. Creator of AlgoLang and the ASTRA AI reference architecture. Hyderabad, India. Website: www.algoprofessor.com" width="100%"></a>
+</p>
 
 **Dr. S. Satyanarayana** is an Agentic AI scientist, educator, inventor and author. He is **Founder, CEO and Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)**, Hyderabad. His work centres on turning frontier AI research into systems people can trust.
 
 🌐 **Website:** [www.algoprofessor.com](https://www.algoprofessor.com/)
-
-<br clear="right">
 
 #### 🎓 Education
 
@@ -208,7 +196,7 @@ timeline
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="assets/algolang-hero-light.svg?v=20261216c" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
+  <a href="https://github.com/drssnaiml1-cell/algolang"><img src="assets/algolang-hero-light.svg?v=20261216d" alt="AlgoLang flow: parallel agents, a deterministic guard and a human gate, with a hash-chained audit log" width="100%"></a>
 </p>
 
 <div align="center">
@@ -309,7 +297,7 @@ timeline
 ## 📈 Research & Supervision
 
 <p align="center">
-  <img src="assets/research-supervision.svg?v=20261119b" alt="Research supervision: 08 Ph.D. research scholars, 38 international postdoctoral scholars (NYUST and NKUST, Taiwan), 10 national postdoctoral scholars, 56 scholars mentored. Research areas: Agentic AI, AI, AGI, ASI, Machine Learning, Deep Learning, NLP, Reinforcement Learning, Graph ML, Quantum ML, Post-Quantum Security, IoT and Cybersecurity, Precision Healthcare, Medical Imaging, Autonomous Systems, Precision Agriculture" width="100%">
+  <img src="assets/research-supervision.svg?v=20261216d" alt="Research supervision: 08 Ph.D. research scholars, 38 international postdoctoral scholars (NYUST and NKUST, Taiwan), 10 national postdoctoral scholars, 56 scholars mentored. Research areas: Agentic AI, AI, AGI, ASI, Machine Learning, Deep Learning, NLP, Reinforcement Learning, Graph ML, Quantum ML, Post-Quantum Security, IoT and Cybersecurity, Precision Healthcare, Medical Imaging, Autonomous Systems, Precision Agriculture" width="100%">
 </p>
 
 <div align="center">
@@ -377,6 +365,6 @@ timeline
 
 **⭐ Star the repos you find useful. It helps other researchers find them.**
 
-<img src="assets/footer.svg?v=20261216c" alt="" width="100%">
+<img src="assets/footer.svg?v=20261216d" alt="" width="100%">
 
 </div>

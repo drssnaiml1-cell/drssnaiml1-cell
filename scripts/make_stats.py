@@ -28,13 +28,15 @@ def esc(s):
 
 STYLE = """<style>.h{font:700 18px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#A8811C}.l{font:400 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#1E293B}
 .v{font:700 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B1F3A}.r{animation:in .6s ease-out backwards}
-@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style>"""
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.w1{animation:wv 9s ease-in-out infinite}.w2{animation:wv 13s ease-in-out infinite reverse}@keyframes wv{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>"""
 
 
 # Same background as assets/header.svg
 DEFS = ('<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBF6E9"/></linearGradient>'
         '<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0B1F3A" stroke-opacity=".035"/></pattern></defs>')
-WAVES = '<g transform="translate(0 130.0) scale(0.3333)"><path d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 S 1300 292, 1400 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/><path d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g>'
+WAVES = '<g transform="translate(0 130.0) scale(0.3333)"><path class="w2" d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 S 1300 292, 1400 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/><path class="w1" d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g>'
 
 
 def card(w, h, title, body):

@@ -44,11 +44,11 @@
     @keyframes meter { 0% { width: 20px; } 50% { width: 108px; } 100% { width: 20px; } }
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .blk, .hash { opacity: 1; } }
-  </style>
+  .w1{animation:wv 9s ease-in-out infinite}.w2{animation:wv 13s ease-in-out infinite reverse}@keyframes wv{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}</style>
 
   <rect width="1280" height="470" fill="url(#bg)"/>
   <rect width="1280" height="470" fill="url(#grid)"/>
-  <g transform="translate(0 150.0) scale(1.0667)"><path d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 S 1300 292, 1400 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/><path d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g>
+  <g transform="translate(0 150.0) scale(1.0667)"><path class="w2" d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 S 1300 292, 1400 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/><path class="w1" d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g>
   <rect x=".5" y=".5" width="1279" height="469" fill="none" stroke="#B8932E" stroke-opacity=".35"/>
 
   <!-- ───────── left: identity ───────── -->

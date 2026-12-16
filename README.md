@@ -309,6 +309,10 @@ He is equally committed to developing the next generation of researchers. He cur
 <!-- ============================ FELLOWSHIP ============================ -->
 ## 🎓 Credentials & Fellowship
 
+<p align="center">
+  <img src="assets/fellowship.svg?v=20261216f" alt="Post-Doctoral Fellowship, Srinivas University, Mangaluru, December 2024. Left: Dr S Satyanarayana presenting the research. Right: at the Post-Doctoral Fellowship presentation. Topic: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models" width="100%">
+</p>
+
 <div align="center">
 
 | | Credential |

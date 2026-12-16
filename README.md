@@ -316,9 +316,7 @@ timeline
 <!-- ============================ FELLOWSHIP ============================ -->
 ## 🎓 Credentials & Fellowship
 
-<table>
-<tr>
-<td width="55%" valign="middle">
+<div align="center">
 
 | | Credential |
 |:--:|:--|
@@ -327,12 +325,7 @@ timeline
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
 | 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
 
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/farsc-membership-card.png?v=20261119b" alt="FARSC membership card, Open Association of Research Society, issued to Satyanarayana Sanakkayala" width="100%">
-</td>
-</tr>
-</table>
+</div>
 
 ---
 

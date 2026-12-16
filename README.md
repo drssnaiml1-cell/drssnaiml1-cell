@@ -571,6 +571,7 @@ He is equally committed to developing the next generation of researchers. He cur
 | 🎓 | **Ph.D.**, Computational Artificial Intelligence, Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
 | 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
+| 🔍 | **Project Reviewer**, Machine Learning and Natural Language Processing (NLP) projects, DST-SERB, Government of India |
 
 </div>
 

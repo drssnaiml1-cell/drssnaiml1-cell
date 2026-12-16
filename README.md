@@ -166,17 +166,6 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
 
-**🔎 Modern AI: RAG, Vector & Graph Databases**
-
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS">
-<img src="https://img.shields.io/badge/Chroma-8F6E14?style=for-the-badge" alt="Chroma">
-<img src="https://img.shields.io/badge/Pinecone-1C17FF?style=for-the-badge" alt="Pinecone">
-<img src="https://img.shields.io/badge/Weaviate-15803D?style=for-the-badge" alt="Weaviate">
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant">
-<img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white" alt="Milvus">
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector">
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
-
 **📊 Modern AI: Serving, Fine-Tuning & LLMOps**
 
 <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logo=vllm&logoColor=white" alt="vLLM">
@@ -307,7 +296,38 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud">
 <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure">
 
-**🗄️ Databases**
+**🧬 AI Databases: Vector Search & RAG**
+
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS">
+<img src="https://img.shields.io/badge/Chroma-8F6E14?style=for-the-badge" alt="Chroma">
+<img src="https://img.shields.io/badge/Pinecone-1C17FF?style=for-the-badge" alt="Pinecone">
+<img src="https://img.shields.io/badge/Weaviate-15803D?style=for-the-badge" alt="Weaviate">
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant">
+<img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white" alt="Milvus">
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector">
+<img src="https://img.shields.io/badge/LanceDB-C2410C?style=for-the-badge" alt="LanceDB">
+<img src="https://img.shields.io/badge/Vespa-1D5A7A?style=for-the-badge" alt="Vespa">
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
+<img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" alt="OpenSearch">
+
+**🕸️ AI Databases: Graph, Analytics & Time-Series**
+
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB">
+<img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse">
+<img src="https://img.shields.io/badge/Google_BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="Google BigQuery">
+<img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black" alt="TimescaleDB">
+<img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+
+**🌊 AI Databases: Lakehouse & Feature Store**
+
+<img src="https://img.shields.io/badge/Delta_Lake-0F766E?style=for-the-badge" alt="Delta Lake">
+<img src="https://img.shields.io/badge/Apache_Iceberg-1E3A6E?style=for-the-badge" alt="Apache Iceberg">
+<img src="https://img.shields.io/badge/Apache_Hudi-0369A1?style=for-the-badge" alt="Apache Hudi">
+<img src="https://img.shields.io/badge/Feast-8F6E14?style=for-the-badge" alt="Feast">
+
+**🗄️ Application Databases**
 
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">

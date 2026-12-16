@@ -541,6 +541,20 @@ He is equally committed to developing the next generation of researchers. He cur
 
 ---
 
+<!-- ============================ BOOKS ============================ -->
+## 📚 Featured Books
+
+<p align="center">Two of my <b>11 books</b>. Click a card to open it on Amazon.</p>
+
+<!-- BOOKS:START -->
+<p align="center">
+  <a href="https://www.amazon.com/dp/6206754189"><img src="assets/books/reinforcement-learning.svg?v=20261216h" width="415" alt="Reinforcement Learning: New Generation Book, by Dr Satyanarayana S, Dr Thayyaba Khatoon MD, N V Madhu Bindu. LAP Lambert Academic Publishing, August 2023  ·  144 pages. View on Amazon.com"></a>
+  <a href="https://www.amazon.in/dp/6206161978"><img src="assets/books/deep-learning.svg?v=20261216h" width="415" alt="Deep Learning, by Dr. S. Satyanarayana. LAP Lambert Academic Publishing, May 2023  ·  96 pages. View on Amazon.in"></a>
+</p>
+<!-- BOOKS:END -->
+
+---
+
 <!-- ============================ FELLOWSHIP ============================ -->
 ## 🎓 Credentials & Fellowship
 

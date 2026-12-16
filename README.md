@@ -528,6 +528,7 @@ He is equally committed to developing the next generation of researchers. He cur
 |:--:|:--|
 | 🧠 | **Post-Doctoral Fellowship**, AI & ML, Srinivas University |
 | 🎓 | **Ph.D.**, Computational Graph Machine Learning Algorithms, Dravidian University |
+| 🎓 | **Ph.D.**, Computational Mathematics (Artificial Intelligence), Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
 | 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
 

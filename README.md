@@ -179,16 +179,9 @@ He is equally committed to developing the next generation of researchers. He cur
 
 </div>
 
-```mermaid
-timeline
-    title Open-source milestones, 2026
-    11 Nov : AlgoLang 1.0
-    19 Nov : AlgoLang 1.4 AlgoOnto : Enterprise AI Curriculum
-    25 Nov : AI Scientist Programme
-    02 Dec : SFHEP-2026 Policy Framework
-    06 Dec : 30-Day Algo Trading
-    15 Dec : AlgoLang 1.5 AlgoVision
-```
+<p align="center">
+  <img src="assets/timeline.svg?v=20261216e" alt="Open-source milestones, 2026. 11 Nov: AlgoLang 1.0. 19 Nov: AlgoLang 1.4 AlgoOnto and Enterprise AI Curriculum. 25 Nov: AI Scientist Programme. 02 Dec: SFHEP-2026 Policy Framework. 06 Dec: 30-Day Algo Trading. 15 Dec: AlgoLang 1.5 AlgoVision" width="100%">
+</p>
 
 ---
 

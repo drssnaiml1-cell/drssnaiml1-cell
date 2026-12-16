@@ -56,7 +56,7 @@
   <a href="https://www.algoprofessor.com/"><img src="assets/about.svg?v=20261216d" alt="Dr S Satyanarayana, Ph.D., PDF (AI), FARSC. Founder, CEO and Chief Agentic AI Scientist, AlgoProfessor. International Postdoctoral Co-Supervisor, NYUST and NKUST, Taiwan. Creator of AlgoLang and the ASTRA AI reference architecture. Hyderabad, India. Website: www.algoprofessor.com" width="100%"></a>
 </p>
 
-**Dr. S. Satyanarayana** is an Agentic AI scientist, educator, inventor and author. He is **Founder, CEO and Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)**, Hyderabad. His work centres on turning frontier AI research into systems people can trust.
+**Dr. Satyanarayana S** is a **Distinguished Scientist, Professor, Algo Trading Strategist, Inventor, Author and Business Leader** born in India. He is **Founder, CEO and Chief Agentic AI Scientist of [AlgoProfessor AI R&D Solutions](https://www.algoprofessor.com)**, Hyderabad. His work centres on turning frontier AI research into systems people can trust.
 
 🌐 **Website:** [www.algoprofessor.com](https://www.algoprofessor.com/)
 

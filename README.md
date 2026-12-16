@@ -185,6 +185,36 @@ He is equally committed to developing the next generation of researchers. He cur
 
 ---
 
+<!-- ============================ PLATFORMS ============================ -->
+## 🌐 AlgoProfessor Platforms
+
+<p align="center"><b>Sixteen platforms, one roof.</b> Click any card to open its site.</p>
+
+<!-- PLATFORMS:START -->
+<p align="center">
+  <a href="https://www.algoprofessor.com/"><img src="assets/platforms/algoprofessor.svg?v=20261216g" width="205" alt="AlgoProfessor: The home of AlgoProfessor AI R&amp;D Solutions: research, talent and products under one roof."></a>
+  <a href="https://aicourses.algoprofessor.com/"><img src="assets/platforms/aicourses.svg?v=20261216g" width="205" alt="AI Courses: Cohort 2026: six 30-day AI scientist tracks with 10 projects and 3 levels each."></a>
+  <a href="https://bootcamp.algoprofessor.com/"><img src="assets/platforms/bootcamp.svg?v=20261216g" width="205" alt="Bootcamp: Intensive AI engineer bootcamp with generative and agentic AI interview preparation."></a>
+  <a href="https://algotrading.algoprofessor.com/"><img src="assets/platforms/algotrading.svg?v=20261216g" width="205" alt="Algo Trading: Algorithmic trading strategy courses built on quantitative finance and reinforcement learning."></a><br>
+  <a href="https://internship.algoprofessor.com/"><img src="assets/platforms/internship.svg?v=20261216g" width="205" alt="Internship: Live AI internships and the 12-day SCI Q1 research paper training programme."></a>
+  <a href="https://q1.algoprofessor.com/"><img src="assets/platforms/q1.svg?v=20261216g" width="205" alt="Q1 Research: Research Paper Agent and end-to-end support for Q1 SCI papers, from training to submission."></a>
+  <a href="https://campus.algoprofessor.com/"><img src="assets/platforms/campus.svg?v=20261216g" width="205" alt="AlgoProfessor Campus: Design, training, research and consultancy for universities and startups, built for 2026–2035 skills."></a>
+  <a href="https://products.algoprofessor.com/"><img src="assets/platforms/products.svg?v=20261216g" width="205" alt="Products: Our product portfolio: QuantOracle, healthcare imaging, university ERP, advertising and AI websites."></a><br>
+  <a href="https://quant.algoprofessor.com/"><img src="assets/platforms/quant.svg?v=20261216g" width="205" alt="QuantOracle™: Live AI market-intelligence platform for Indian futures and options: NIFTY, BANKNIFTY and NSE stocks."></a>
+  <a href="https://algocrewos.algoprofessor.com/"><img src="assets/platforms/algocrewos.svg?v=20261216g" width="205" alt="AlgoCrew OS: Our agentic workflow product for software companies, with a live multi-agent simulation."></a>
+  <a href="https://aisecurity.algoprofessor.com/"><img src="assets/platforms/aisecurity.svg?v=20261216g" width="205" alt="AI Security: Enterprise AI security and AI supply-chain assurance, grounded in our security research."></a>
+  <a href="https://kritios.algoprofessor.com/"><img src="assets/platforms/kritios.svg?v=20261216g" width="205" alt="Kritios: A new AlgoProfessor platform. Visit the site for details."></a><br>
+  <a href="https://www.research.algoprofessor.com/"><img src="assets/platforms/research.svg?v=20261216g" width="205" alt="Research &amp; Careers: MS, Ph.D. and post-doc admission consulting for top-ranked universities, plus careers at AlgoProfessor."></a>
+  <a href="https://publications.algoprofessor.com/"><img src="assets/platforms/publications.svg?v=20261216g" width="205" alt="Publications: Books in emerging technologies with ISBN, plus journals. Founded in 1982 as Satyans Publications."></a>
+  <a href="https://policies.algoprofessor.com/"><img src="assets/platforms/policies.svg?v=20261216g" width="205" alt="Education Policies: Our education policy proposals: the NEP 2020 Learn-Build model and the Campus framework."></a>
+  <a href="https://www.apsuperai.algoprofessor.com/"><img src="assets/platforms/apsuperai.svg?v=20261216g" width="205" alt="AP-Super AI Society: Professional society for superintelligence research, with four membership tiers."></a>
+</p>
+<!-- PLATFORMS:END -->
+
+<p align="center"><sub>Trading platforms and courses are educational and non-advisory. Not a SEBI-registered analyst; no buy or sell recommendations.</sub></p>
+
+---
+
 <!-- ============================ PROJECTS ============================ -->
 ## 🚀 Featured Projects
 

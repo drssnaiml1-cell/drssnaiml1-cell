@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250" role="img" aria-label="AlgoProfessor Campus: Design, training, research and consultancy for universities and startups, built for 2026–2035 skills. campus.algoprofessor.com">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBF6E9"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0B1F3A" stroke-opacity=".035"/></pattern><linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A227" stop-opacity="0"/><stop offset=".5" stop-color="#C9A227" stop-opacity=".16"/><stop offset="1" stop-color="#C9A227" stop-opacity="0"/></linearGradient><clipPath id="k"><rect width="300" height="250" rx="16"/></clipPath></defs>
+<style>.k{font:700 13px "Segoe UI",Helvetica,Arial,sans-serif;fill:#A8811C;letter-spacing:2px}.n{font:800 21px "Segoe UI",Helvetica,Arial,sans-serif;fill:#0B1F3A}.p{font:500 17px "Segoe UI",Helvetica,Arial,sans-serif;fill:#334155}.a{font:700 16px "Segoe UI",Helvetica,Arial,sans-serif;fill:#8F6E14}
+.in{animation:in .8s 0.42s cubic-bezier(.2,.8,.2,1) backwards}@keyframes in{from{opacity:.4;transform:translateY(16px)}to{opacity:1;transform:none}}
+.gl{animation:gl 8s 4.0s ease-in-out infinite backwards}@keyframes gl{0%{transform:translateX(0)}30%,100%{transform:translateX(480px)}}
+.bd{animation:bd 4s 1.2s ease-in-out infinite}@keyframes bd{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.95}}
+.ar{animation:ar 2.4s ease-in-out infinite}@keyframes ar{0%,100%{transform:none}50%{transform:translate(3px,-3px)}}
+.w1{animation:wv 9s ease-in-out infinite}.w2{animation:wv 13s ease-in-out infinite reverse}@keyframes wv{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#k)"><rect width="300" height="250" fill="url(#bg)"/><rect width="300" height="250" fill="url(#grid)"/>
+<g transform="translate(0 70) scale(.6)"><path class="w2" d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/><path class="w1" d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g>
+<rect class="gl" x="-130" width="110" height="250" fill="url(#sh)"/></g>
+<g class="in"><text x="22" y="38" class="k">LEARN</text><text x="22" y="70" class="n">AlgoProfessor Campus</text><text x="22" y="103" class="p">Design, training, research</text><text x="22" y="126" class="p">and consultancy for</text><text x="22" y="149" class="p">universities and startups,</text><text x="22" y="172" class="p">built for 2026–2035 skills.</text>
+<path d="M22 191 H278" stroke="#B8932E" stroke-opacity=".5" stroke-dasharray="4 4"/><text x="22" y="217" class="a">campus.algoprofessor.com</text>
+<path class="ar" d="M267 217 L277 207 M269 207 H277 V215" stroke="#A8811C" stroke-width="2" fill="none"/></g>
+<rect class="bd" x="1" y="1" width="298" height="248" rx="15" fill="none" stroke="#B8932E" stroke-width="1.6"/></svg>

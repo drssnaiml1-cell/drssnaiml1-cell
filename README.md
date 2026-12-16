@@ -570,6 +570,7 @@ He is equally committed to developing the next generation of researchers. He cur
 | 🎓 | **Ph.D.**, Computational Graph Machine Learning Algorithms, Dravidian University |
 | 🎓 | **Ph.D.**, Computational Artificial Intelligence, Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
+| 📊 | **SAS Certified**, SAS Institute |
 | 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
 | 🔍 | **Project Reviewer**, Machine Learning and Natural Language Processing (NLP) projects, DST-SERB, Government of India |
 | 📝 | **Reviewer, Q1 Journals**:<br>• *Journal of Big Data*<br>• *Biomedical Signal Processing and Control*<br>• *PLOS ONE*<br>• *IEEE Transactions on Intelligent Transportation Systems*<br>• *IEEE Internet of Things Journal* |

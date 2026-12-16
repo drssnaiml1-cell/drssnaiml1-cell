@@ -1,5 +1,5 @@
 # Draws the profile's live cards daily and on demand: contribution snake, GitHub stats and top languages
-# (navy and gold), published to the `output` branch. No outside card services are needed.
+# (light tricolour cards), published to the `output` branch. No outside card services are needed.
 name: Profile cards
 on:
   schedule:

@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/impact.svg" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 21 AI applications built in AlgoLang" width="100%">
+  <img src="assets/impact.svg?v=20261216" alt="Impact: 75+ publications, 11+ patents, 11 books, 56 Ph.D. and postdoctoral scholars, 22 years, 22 AI applications built in AlgoLang" width="100%">
 </p>
 
 ---
@@ -31,12 +31,12 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg" alt="GitHub stats" width="48%">
-  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg" alt="Top languages" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/stats.svg?v=20261216" alt="GitHub stats" width="48%">
+  <img src="https://raw.githubusercontent.com/drssnaiml1-cell/drssnaiml1-cell/output/languages.svg?v=20261216" alt="Top languages" width="48%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=drssnaiml1-cell&hide_border=true&background=0B1F3A&ring=C9A227&fire=F2D372&currStreakLabel=C9A227&sideLabels=E8ECF4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B9C3D6&stroke=1E3A6E" alt="Contribution streak" width="70%">
+  <img src="https://streak-stats.demolab.com?user=drssnaiml1-cell&background=FFFFFF&border=DDE3EA&border_radius=14&ring=F07F00&fire=FF9933&currStreakLabel=E07B00&sideLabels=0B1F3A&currStreakNum=0B1F3A&sideNums=138808&dates=475569&stroke=DDE3EA" alt="Contribution streak" width="70%">
 </p>
 
 <p align="center">

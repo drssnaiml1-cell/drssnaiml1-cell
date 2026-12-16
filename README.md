@@ -193,13 +193,12 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/RAGAS-1D5A7A?style=for-the-badge" alt="RAGAS">
 <img src="https://img.shields.io/badge/DeepEval-6D28D9?style=for-the-badge" alt="DeepEval">
 
-**🧠 Machine Learning, Graph & Quantum**
+**🧠 Machine Learning & Graph**
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 <img src="https://img.shields.io/badge/PyG-3C2179?style=for-the-badge&logo=pyg&logoColor=white" alt="PyG">
-<img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit">
 
 **👁️ Computer Vision: Detection, Segmentation & Multimodal**
 
@@ -265,6 +264,30 @@ He is equally committed to developing the next generation of researchers. He cur
 <img src="https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Isaac Sim">
 <img src="https://img.shields.io/badge/Unity_ML--Agents-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity ML-Agents">
 <img src="https://img.shields.io/badge/PyBullet-1D5A7A?style=for-the-badge" alt="PyBullet">
+
+**⚛️ Quantum Computing: SDKs & Quantum ML**
+
+<img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit">
+<img src="https://img.shields.io/badge/Qiskit_Aer-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer">
+<img src="https://img.shields.io/badge/Qiskit_Machine_Learning-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Machine Learning">
+<img src="https://img.shields.io/badge/PennyLane-0B1F3A?style=for-the-badge" alt="PennyLane">
+<img src="https://img.shields.io/badge/Cirq-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Cirq">
+<img src="https://img.shields.io/badge/TensorFlow_Quantum-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Quantum">
+<img src="https://img.shields.io/badge/NVIDIA_CUDA--Q-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA CUDA-Q">
+<img src="https://img.shields.io/badge/NVIDIA_cuQuantum-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA cuQuantum">
+<img src="https://img.shields.io/badge/TKET-0F766E?style=for-the-badge" alt="TKET">
+<img src="https://img.shields.io/badge/OpenQASM-8F6E14?style=for-the-badge" alt="OpenQASM">
+
+**🛰️ Quantum Computing: Hardware, Cloud & Quantum-Safe Security**
+
+<img src="https://img.shields.io/badge/IBM_Quantum-0F62FE?style=for-the-badge" alt="IBM Quantum">
+<img src="https://img.shields.io/badge/Amazon_Braket-232F3E?style=for-the-badge" alt="Amazon Braket">
+<img src="https://img.shields.io/badge/Azure_Quantum-0078D4?style=for-the-badge" alt="Azure Quantum">
+<img src="https://img.shields.io/badge/D--Wave_Ocean-008CD7?style=for-the-badge&logo=dwavesystems&logoColor=white" alt="D-Wave Ocean">
+<img src="https://img.shields.io/badge/Quantinuum-1D5A7A?style=for-the-badge" alt="Quantinuum">
+<img src="https://img.shields.io/badge/Open_Quantum_Safe_(liboqs)-15803D?style=for-the-badge" alt="Open Quantum Safe (liboqs)">
+<img src="https://img.shields.io/badge/ML--KEM-8F6E14?style=for-the-badge" alt="ML-KEM">
+<img src="https://img.shields.io/badge/ML--DSA-8F6E14?style=for-the-badge" alt="ML-DSA">
 
 **💻 Languages**
 

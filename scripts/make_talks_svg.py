@@ -13,8 +13,9 @@ from PIL import Image
 ROWS = [  # (row height, [(file, caption)]) ; widths follow each photo's own shape, so nothing is cropped
     (400, [("assets/talk-jbiet-fdp.jpg", "FDP Session 2, JBIET, Hyderabad"),
            ("assets/talk-jbiet-felicitation.jpg", "Felicitated at the JBIET FDP")]),
-    (340, [("assets/talk-research-writing.jpg", "Research Paper Writing, Nov 2025"),
-           ("assets/talk-mru-healthcare-ai.jpg", "Healthcare AI Seminar, Malla Reddy University")]),
+    (370, [("assets/talk-mru-dr-project.jpg", "Diabetic Retinopathy with Deep Learning, Sep 2025"),
+           ("assets/talk-research-writing.jpg", "Research Paper Writing, Nov 2025")]),
+    (300, [("assets/talk-mru-healthcare-ai.jpg", "Healthcare AI Seminar, Malla Reddy University")]),
 ]
 GAP, PY0, CAP = 30, 112, 62
 PHOTOS = []
@@ -43,7 +44,7 @@ o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
 <g clip-path="url(#k)"><rect width="{W}" height="{H}" fill="url(#bg)"/><rect width="{W}" height="{H}" fill="url(#grid)"/>
 <g transform="translate(0 {H - 300})"><path class="w2" d="M-100 262 C 100 232, 300 292, 500 262 S 900 232, 1100 262 S 1300 292, 1400 262 V300 H-100 Z" fill="#B8932E" fill-opacity=".10"/>
 <path class="w1" d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g></g>
-<text x="{W / 2}" y="46" text-anchor="middle" class="h">INVITED TALKS · FACULTY DEVELOPMENT PROGRAMMES · RESEARCH WRITING</text>
+<text x="{W / 2}" y="46" text-anchor="middle" class="h">INVITED TALKS · FACULTY DEVELOPMENT PROGRAMMES · TEACHING · RESEARCH WRITING</text>
 <text x="{W / 2}" y="82" text-anchor="middle" class="t">Generative AI and Healthcare AI  ·  Writing for Nature and IEEE Transactions</text>''']
 for i, (f, x, PY, PW, PH, cap) in enumerate(PHOTOS):
     b = base64.b64encode(open(f, "rb").read()).decode()

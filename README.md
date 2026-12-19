@@ -542,6 +542,13 @@ He is equally committed to developing the next generation of researchers. He cur
 </p>
 
 <div align="center">
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <img src="assets/research-supervision-portfolio.jpg?v=20261219a" alt="Research Supervision Portfolio poster: Dr S Satyanarayana, Ph.D., PDF (AI). 08 Ph.D. research scholars, 38 international postdoctoral scholars, 10 national postdoctoral scholars, 56 scholars mentored, with research areas from Agentic AI to Precision Agriculture" width="100%">
+      <br><sub><b>Research Supervision Portfolio</b></sub>
+    </td>
+    <td width="58%" valign="middle">
 
 | | Output | Count |
 |:--:|:-----------|:----:|
@@ -553,6 +560,9 @@ He is equally committed to developing the next generation of researchers. He cur
 | 🎓 | **Ph.D. research scholars** | 8 |
 | 🧑‍🎓 | **Postdoctoral scholars** | 48 |
 
+    </td>
+  </tr>
+</table>
 </div>
 
 ---

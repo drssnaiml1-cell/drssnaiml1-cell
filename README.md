@@ -603,7 +603,7 @@ He is equally committed to developing the next generation of researchers. He cur
 <br>
 
 <p align="center">
-  <img src="assets/certifications.svg?v=20261219a" alt="Professional certifications: Introduction to Generative AI, Google Cloud via Coursera, February 2024; AWS Cloud Practitioner Essentials, Amazon Web Services via Coursera, June 2023; Machine Learning for All, University of London via Coursera, June 2023; SAS Certified Base Programmer for SAS 9, SAS Institute, November 2011" width="100%">
+  <img src="assets/certifications.svg?v=20261219b" alt="Professional certifications: Introduction to Generative AI, Google Cloud via Coursera, February 2024; Prompt Engineering for ChatGPT, Vanderbilt University via Coursera, June 2023; AWS Cloud Practitioner Essentials, Amazon Web Services via Coursera, June 2023; Machine Learning for All, University of London via Coursera, June 2023; AI For Everyone, DeepLearning.AI via Coursera, May 2023; SAS Certified Base Programmer for SAS 9, SAS Institute, November 2011" width="100%">
 </p>
 
 <div align="center">
@@ -611,8 +611,10 @@ He is equally committed to developing the next generation of researchers. He cur
 | | Certification | Issuer | Year | Verify |
 |:--:|:--|:--|:--:|:--:|
 | ☁️ | **Introduction to Generative AI** | Google Cloud (Coursera) | 2024 | [Verify](https://coursera.org/verify/3TA5UQLHVWA8) |
+| 💬 | **Prompt Engineering for ChatGPT** | Vanderbilt University (Coursera) | 2023 | [Verify](https://coursera.org/verify/EFFNXBDNGQ67) |
 | 🟧 | **AWS Cloud Practitioner Essentials** | Amazon Web Services (Coursera) | 2023 | [Verify](https://coursera.org/verify/4TV6257ATAR7) |
 | 🤖 | **Machine Learning for All** | University of London (Coursera) | 2023 | [Verify](https://coursera.org/verify/SC7AGLAASR7Q) |
+| 🧠 | **AI For Everyone** | DeepLearning.AI (Coursera) | 2023 | [Verify](https://coursera.org/verify/GPKSK7R5TGC8) |
 | 📊 | **SAS Certified Base Programmer for SAS 9** | SAS Institute | 2011 | |
 
 </div>

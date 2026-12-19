@@ -541,6 +541,24 @@ He is equally committed to developing the next generation of researchers. He cur
 
 ---
 
+<!-- ============================ TALKS ============================ -->
+## 🎤 Invited Talks & Workshops
+
+<p align="center">
+  <img src="assets/talks.svg?v=20261219a" alt="Invited talks. Left: Faculty Development Programme, Session 2, JB Institute of Engineering and Technology, Hyderabad, on Machine Learning and Generative AI Techniques for Health Care Innovation. Right: Dr S Satyanarayana presenting Strategic Research Paper Writing, a comprehensive guide for Nature and IEEE Transactions, 20 November 2025" width="100%">
+</p>
+
+<div align="center">
+
+| | Talk | Host |
+|:--:|:--|:--|
+| 🩺 | **Generative AI Techniques in Health Care and Teaching Strategies for AI in Health Care Courses**<br><sub>FDP on Machine Learning and Generative AI Techniques for Health Care Innovation, Session 2</sub> | JB Institute of Engineering & Technology (UGC Autonomous), Hyderabad |
+| ✍️ | **Strategic Research Paper Writing: A Comprehensive Guide for Nature & IEEE Transactions**<br><sub>20 November 2025</sub> | Department of AI & ML, Malla Reddy University, Hyderabad |
+
+</div>
+
+---
+
 <!-- ============================ BOOKS ============================ -->
 ## 📚 Featured Books
 

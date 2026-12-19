@@ -519,6 +519,12 @@ He is equally committed to developing the next generation of researchers. He cur
 | Quantum AI | AlgoQ Quantum AI Lab (VQE, kernels, hardware backends) |
 </details>
 
+### 🌾 In the Field: M2M SCADA
+
+<p align="center">
+  <img src="assets/m2m-scada.svg?v=20261219a" alt="M2M SCADA makes villages smart: Dr S Satyanarayana handing over an M2M SCADA unit to a farmer in the field, for remote monitoring and control" width="100%">
+</p>
+
 ---
 
 <!-- ============================ RESEARCH ============================ -->

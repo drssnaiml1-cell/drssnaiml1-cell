@@ -542,6 +542,8 @@ He is equally committed to developing the next generation of researchers. He cur
 | 💡 | **Published patents** | 11+ |
 | 📖 | **Books** | 11 |
 | 🧑‍🎓 | **Ph.D. and postdoctoral scholars mentored** | 56 |
+| 🛠️ | **B.Tech projects guided** | 200 |
+| 🔬 | **M.Tech projects guided** | 15 |
 
 </div>
 

@@ -3,21 +3,24 @@ import base64
 import re
 import sys
 
-W, H = 1200, 655
+W, H = 1200, 605
 hdr = open("assets/header.svg").read()
 BG = re.search(r'<linearGradient id="bg".*?</linearGradient>', hdr)[0]
 GRID = re.search(r'<pattern id="grid".*?</pattern>', hdr)[0]
 F = '"Segoe UI",Helvetica,Arial,sans-serif'
-PW, PH, PY = 540, 450, 112
-PHOTOS = [("assets/talk-jbiet-fdp.jpg", 45, "FDP Session 2, JB Institute of Engineering & Technology"), ("assets/talk-research-writing.jpg", 615, "Strategic Research Paper Writing, 20 November 2025")]
+PH, PY = 400, 112
+PHOTOS = [("assets/talk-jbiet-fdp.jpg", 20, 510, "FDP Session 2, JBIET, Hyderabad"),
+          ("assets/talk-jbiet-felicitation.jpg", 550, 305, "Felicitated at the JBIET FDP"),
+          ("assets/talk-research-writing.jpg", 875, 305, "Research Paper Writing, Nov 2025")]
+CLIPS = "".join(f'<clipPath id="p{i}"><rect x="{x}" y="{PY}" width="{w}" height="{PH}" rx="14"/></clipPath>' for i, (_, x, w, _) in enumerate(PHOTOS))
 o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Invited talks: two photographs">
 <defs>{BG}{GRID}<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
-<clipPath id="k"><rect width="{W}" height="{H}" rx="18"/></clipPath><clipPath id="p0"><rect x="45" y="{PY}" width="{PW}" height="{PH}" rx="14"/></clipPath><clipPath id="p1"><rect x="615" y="{PY}" width="{PW}" height="{PH}" rx="14"/></clipPath>
+<clipPath id="k"><rect width="{W}" height="{H}" rx="18"/></clipPath>{CLIPS}
 <filter id="sd" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0B1F3A" flood-opacity=".22"/></filter></defs>
 <style>
-.h{{font:700 13px {F};fill:#A8811C;letter-spacing:4px}}.t{{font:700 21px {F};fill:#0B1F3A}}.c{{font:600 17px {F};fill:#1E3A6E}}
+.h{{font:700 13px {F};fill:#A8811C;letter-spacing:4px}}.t{{font:700 21px {F};fill:#0B1F3A}}.c{{font:600 16px {F};fill:#1E3A6E}}
 .up{{animation:up .9s cubic-bezier(.2,.8,.2,1) backwards}}@keyframes up{{from{{opacity:0;transform:translateY(24px)}}to{{opacity:1;transform:none}}}}
-.gl{{animation:gl 7s ease-in-out infinite backwards}}@keyframes gl{{0%,20%{{transform:translateX(0)}}60%,100%{{transform:translateX(860px)}}}}
+.gl{{animation:gl 7s ease-in-out infinite backwards}}@keyframes gl{{0%,20%{{transform:translateX(0)}}60%,100%{{transform:translateX(600px)}}}}
 .bd{{animation:bd 4s ease-in-out infinite}}@keyframes bd{{0%,100%{{stroke-opacity:.45}}50%{{stroke-opacity:1}}}}
 .w1{{animation:wv 9s ease-in-out infinite}}.w2{{animation:wv 13s ease-in-out infinite reverse}}@keyframes wv{{0%,100%{{transform:translateX(0)}}50%{{transform:translateX(-60px)}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
@@ -27,7 +30,7 @@ o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
 <path class="w1" d="M-100 272 C 150 247, 350 297, 600 272 S 1000 252, 1300 274 V300 H-100 Z" fill="#B8932E" fill-opacity=".22"/></g></g>
 <text x="{W / 2}" y="46" text-anchor="middle" class="h">INVITED TALKS · FACULTY DEVELOPMENT PROGRAMMES · RESEARCH WRITING</text>
 <text x="{W / 2}" y="82" text-anchor="middle" class="t">Generative AI in Health Care  ·  Writing for Nature and IEEE Transactions</text>''']
-for i, (f, x, cap) in enumerate(PHOTOS):
+for i, (f, x, PW, cap) in enumerate(PHOTOS):
     b = base64.b64encode(open(f, "rb").read()).decode()
     o.append(f'<g class="up" style="animation-delay:{.2 + i * .3:.1f}s"><rect x="{x}" y="{PY}" width="{PW}" height="{PH}" rx="14" fill="#FFFFFF" filter="url(#sd)"/>'
              f'<g clip-path="url(#p{i})"><image x="{x}" y="{PY}" width="{PW}" height="{PH}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b}"/>'

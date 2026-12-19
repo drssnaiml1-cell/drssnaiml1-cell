@@ -388,6 +388,13 @@ He is equally committed to developing the next generation of researchers. He cur
   <img src="assets/timeline.svg?v=20261216e" alt="Open-source milestones, 2026. 11 Nov: AlgoLang 1.0. 19 Nov: AlgoLang 1.4 AlgoOnto and Enterprise AI Curriculum. 25 Nov: AI Scientist Programme. 02 Dec: SFHEP-2026 Policy Framework. 06 Dec: 30-Day Algo Trading. 15 Dec: AlgoLang 1.5 AlgoVision" width="100%">
 </p>
 
+
+### 🌟 Leadership & Education Vision
+
+<p align="center">
+  <img src="assets/vision.svg?v=20261219a" alt="Leadership and education vision. Left: Dr S Satyanarayana beside the wall quote Leadership is the capacity to translate vision into reality. Right: beside the John Dewey quote Education is not preparation for life, education is life itself" width="100%">
+</p>
+
 ---
 
 <!-- ============================ PLATFORMS ============================ -->

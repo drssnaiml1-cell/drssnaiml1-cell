@@ -57,3 +57,12 @@ o.append('<g class="in" style="animation-delay:1.6s"><rect x="470" y="352" width
          '<text x="635" y="380" text-anchor="middle" class="w">www.algoprofessor.com  →</text></g></g>')
 o.append(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="#B8932E" stroke-opacity=".35"/></svg>')
 open(sys.argv[1] if len(sys.argv) > 1 else "assets/about.svg", "w").write("\n".join(o))
+
+# AlgoProfessor letterhead style: 3D blocks on cards and badges (scripts/letterhead_style.py)
+import os as _os  # noqa: E402
+import sys as _sys  # noqa: E402
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from letterhead_style import restyle_dir  # noqa: E402
+
+restyle_dir(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "assets"), keep_colours=True)

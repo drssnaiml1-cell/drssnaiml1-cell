@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" aria-hidden="true">
-<style>.w{animation:w 11s ease-in-out infinite}@keyframes w{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}.v{animation:w 15s ease-in-out infinite reverse}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<path class="w" d="M-100 40 C 150 10, 350 70, 600 40 S 1000 15, 1300 42 V110 H-100 Z" fill="#B8932E" fill-opacity=".16"/>
-<path class="v" d="M-100 60 C 200 35, 420 85, 700 58 S 1100 40, 1300 62 V110 H-100 Z" fill="#B8932E" fill-opacity=".28"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" aria-hidden="true" data-style="algoprofessor-letterhead">
+<defs /><style>.w{animation:w 11s ease-in-out infinite}@keyframes w{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}.v{animation:w 15s ease-in-out infinite reverse}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path class="w" d="M-100 40 C 150 10, 350 70, 600 40 S 1000 15, 1300 42 V110 H-100 Z" fill="#B8932E" fill-opacity=".16" />
+<path class="v" d="M-100 60 C 200 35, 420 85, 700 58 S 1100 40, 1300 62 V110 H-100 Z" fill="#B8932E" fill-opacity=".28" />
 </svg>

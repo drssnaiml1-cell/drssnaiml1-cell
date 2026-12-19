@@ -54,3 +54,12 @@ s = open("README.md").read()
 a, b = "<!-- BOOKS:START -->", "<!-- BOOKS:END -->"
 i, j = s.index(a) + len(a), s.index(b)
 open("README.md", "w").write(s[:i] + '\n<p align="center">\n' + "\n".join(cells) + "\n</p>\n" + s[j:])
+
+# AlgoProfessor letterhead style: 3D blocks on cards and badges (scripts/letterhead_style.py)
+import os as _os  # noqa: E402
+import sys as _sys  # noqa: E402
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from letterhead_style import restyle_dir  # noqa: E402
+
+restyle_dir(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "assets"), keep_colours=True)

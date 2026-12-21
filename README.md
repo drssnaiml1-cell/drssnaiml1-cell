@@ -412,7 +412,7 @@ He is equally committed to developing the next generation of researchers. He cur
   <a href="https://q1.algoprofessor.com/"><img src="assets/platforms/q1.svg?v=20261216g" width="205" alt="Q1 Research: Research Paper Agent and end-to-end support for Q1 SCI papers, from training to submission."></a>
   <a href="https://campus.algoprofessor.com/"><img src="assets/platforms/campus.svg?v=20261216g" width="205" alt="AlgoProfessor Campus: Design, training, research and consultancy for universities and startups, built for 2026–2035 skills."></a>
   <a href="https://products.algoprofessor.com/"><img src="assets/platforms/products.svg?v=20261216g" width="205" alt="Products: Our product portfolio: QuantOracle, healthcare imaging, university ERP, advertising and AI websites."></a><br>
-  <a href="https://quant.algoprofessor.com/"><img src="assets/platforms/quant.svg?v=20261216g" width="205" alt="QuantOracle™: Live AI market-intelligence platform for Indian futures and options: NIFTY, BANKNIFTY and NSE stocks."></a>
+  <a href="https://quant.algoprofessor.com/"><img src="assets/platforms/quant.svg?v=20261221a" width="205" alt="QuantOracle™: Dr S Satyanarayana's AI forecasting platform with CoreSignal™ and AlphaEdge™ for NIFTY, BANKNIFTY, NSE stocks."></a>
   <a href="https://algocrewos.algoprofessor.com/"><img src="assets/platforms/algocrewos.svg?v=20261216g" width="205" alt="AlgoCrew OS: Our agentic workflow product for software companies, with a live multi-agent simulation."></a>
   <a href="https://aisecurity.algoprofessor.com/"><img src="assets/platforms/aisecurity.svg?v=20261216g" width="205" alt="AI Security: Enterprise AI security and AI supply-chain assurance, grounded in our security research."></a>
   <a href="https://kritios.algoprofessor.com/"><img src="assets/platforms/kritios.svg?v=20261216g" width="205" alt="Kritios: A new AlgoProfessor platform. Visit the site for details."></a><br>
@@ -424,6 +424,32 @@ He is equally committed to developing the next generation of researchers. He cur
 <!-- PLATFORMS:END -->
 
 <p align="center"><sub>Trading platforms and courses are educational and non-advisory. Not a SEBI-registered analyst; no buy or sell recommendations.</sub></p>
+
+### 💹 Innovation Product: QuantOracle™
+
+<div align="center">
+
+**AlgoProfessor QuantOracle™ v3.1, an AI-powered market-intelligence platform conceived and built by Dr S Satyanarayana**<br>
+<sub>CoreSignal™ & AlphaEdge™ intelligent market forecasting for Indian markets · <a href="https://quant.algoprofessor.com/">quant.algoprofessor.com</a></sub>
+
+</div>
+
+| | Component | What it does |
+|:--:|:--|:--|
+| 🧠 | **CoreSignal™ engine** | Primary forecasting engine for price direction and levels |
+| 🎯 | **AlphaEdge™ engine** | Expert-routing engine: the **QuantRoute™** dispatch matrix activates four **QuantModules™**: VectorPulse™, StormSense™, SpringBack™ and ThrustEdge™ |
+| 📈 | **Signal Forecast** | Dual-engine forecasts over 5, 10, 20 or 30-day horizons, with conservative, moderate or aggressive risk profiles, support and resistance zones, and trade setup cards |
+| 🧪 | **Strategy Lab** | Backtests multi-leg options strategies (Iron Condor, Short Straddle, Jade Lizard and more) with Black-Scholes pricing, stop-loss and target logic, and 25+ performance metrics |
+| 🔌 | **Data & APIs** | NSE Bhavcopy or quote CSV upload with auto-detected columns; Yahoo Finance, Alpha Vantage, Twelve Data or custom REST APIs |
+| 📄 | **PDF Reports** | Five report types, including Intelligence Core, Signal Forecast and Strategy Backtest |
+
+**Markets covered:** NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and about 60 NSE stocks across banking, IT, energy, consumer, pharma and industrial sectors.
+
+<p align="center">
+  <a href="https://quant.algoprofessor.com/"><img src="https://img.shields.io/badge/Launch-QuantOracle%E2%84%A2-0B1F3A?style=for-the-badge&labelColor=B8932E" alt="Launch QuantOracle"></a>
+</p>
+
+<p align="center"><sub><b>Disclaimer:</b> Not a SEBI-registered analyst, research analyst or investment adviser. No buy or sell calls, messages, posts, recommendations or tips. Non-advisory and discretionary; not responsible for any profit or loss. All content and videos are for education only.</sub></p>
 
 ---
 

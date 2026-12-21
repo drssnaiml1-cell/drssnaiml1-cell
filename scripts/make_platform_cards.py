@@ -15,7 +15,7 @@ P = [  # slug, category, colour, name, description lines, shown address, link
     ("q1", "LEARN", GOLD, "Q1 Research", ["Research Paper Agent and", "end-to-end support for Q1", "SCI papers, from training", "to submission."]),
     ("campus", "LEARN", GOLD, "AlgoProfessor Campus", ["Design, training, research", "and consultancy for", "universities and startups,", "built for 2026–2035 skills."]),
     ("products", "PRODUCTS", NAVY, "Products", ["Our product portfolio:", "QuantOracle, healthcare", "imaging, university ERP,", "advertising and AI websites."]),
-    ("quant", "PRODUCTS", NAVY, "QuantOracle™", ["Live AI market-intelligence", "platform for Indian futures", "and options: NIFTY,", "BANKNIFTY and NSE stocks."]),
+    ("quant", "INNOVATION PRODUCT", NAVY, "QuantOracle™", ["Dr S Satyanarayana's AI", "forecasting platform with", "CoreSignal™ and AlphaEdge™ for", "NIFTY, BANKNIFTY, NSE stocks."]),
     ("algocrewos", "PRODUCTS", NAVY, "AlgoCrew OS", ["Our agentic workflow", "product for software", "companies, with a live", "multi-agent simulation."]),
     ("aisecurity", "SERVICES", NAVY, "AI Security", ["Enterprise AI security and AI", "supply-chain assurance,", "grounded in our security", "research."]),
     ("kritios", "PLATFORM", NAVY, "Kritios", ["A new AlgoProfessor", "platform. Visit the site", "for details."]),

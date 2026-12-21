@@ -13,21 +13,21 @@ PW = round(PH * 632 / 450)
 b = base64.b64encode(open("assets/m2m-scada-field.jpg", "rb").read()).decode()
 TX = X + PW + 50
 LINES = [
-    ("h", "FIELD DEPLOYMENT · IoT · SMART VILLAGES"),
+    ("h", "KL UNIVERSITY · SMART VILLAGES · 2017"),
     ("t", "M2M SCADA"),
     ("s", "Makes Villages Smart"),
     ("gap", ""),
-    ("k", "WHAT"),
-    ("v", "Machine-to-machine SCADA unit"),
-    ("v", "for remote monitoring and control"),
+    ("k", "ROLE"),
+    ("v", "Head, Faculty of Internet of Things,"),
+    ("v", "taking IoT to villages around KLU"),
     ("gap", ""),
     ("k", "WHERE"),
-    ("v", "On the farm, handed over"),
-    ("v", "directly to the farmer"),
+    ("v", "Mellapudi, Duggirala, Tenali, Tadepalli"),
+    ("v", "and Nuttakki, Guntur District, AP"),
     ("gap", ""),
-    ("k", "WHY"),
-    ("v", "Research that reaches"),
-    ("v", "the village, not just the lab"),
+    ("k", "WHAT"),
+    ("v", "Smart pump, market yard boards,"),
+    ("v", "tele-cardiac care and smart school"),
 ]
 STEP = {"h": 40, "t": 34, "s": 38, "gap": 18, "k": 26, "v": 30}
 o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="M2M SCADA field deployment: makes villages smart">
@@ -36,7 +36,7 @@ o = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
 <filter id="sd" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0B1F3A" flood-opacity=".22"/></filter></defs>
 <style>
 .h{{font:700 13px {F};fill:#A8811C;letter-spacing:4px}}.t{{font:700 34px {F};fill:#0B1F3A}}.s{{font:600 19px {F};fill:#1E3A6E}}
-.k{{font:700 12px {F};fill:#A8811C;letter-spacing:3px}}.v{{font:600 19px {F};fill:#0B1F3A}}
+.k{{font:700 12px {F};fill:#A8811C;letter-spacing:3px}}.v{{font:600 18px {F};fill:#0B1F3A}}
 .up{{animation:up .9s cubic-bezier(.2,.8,.2,1) backwards}}@keyframes up{{from{{opacity:0;transform:translateY(24px)}}to{{opacity:1;transform:none}}}}
 .gl{{animation:gl 7s ease-in-out infinite backwards}}@keyframes gl{{0%,20%{{transform:translateX(0)}}60%,100%{{transform:translateX(640px)}}}}
 .bd{{animation:bd 4s ease-in-out infinite}}@keyframes bd{{0%,100%{{stroke-opacity:.45}}50%{{stroke-opacity:1}}}}

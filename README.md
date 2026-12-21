@@ -529,8 +529,23 @@ He is equally committed to developing the next generation of researchers. He cur
 ### 🌾 In the Field: M2M SCADA
 
 <p align="center">
-  <img src="assets/m2m-scada.svg?v=20261219a" alt="M2M SCADA makes villages smart: Dr S Satyanarayana handing over an M2M SCADA unit to a farmer in the field, for remote monitoring and control" width="100%">
+  <img src="assets/m2m-scada.svg?v=20261221a" alt="M2M SCADA makes villages smart, KL University, 2017: Dr S Satyanarayana, head of the Faculty of Internet of Things, handing over an M2M SCADA unit to a farmer in Guntur District" width="100%">
 </p>
+
+<div align="center">
+
+As head of KL University's **Faculty of Internet of Things** (2017), led the university's Smart Village mission with M2M SCADA Solutions, taking IoT out of the lab and into the villages of Guntur District, Andhra Pradesh.
+
+| | Smart Village solution | Where | What it does |
+|:--:|:--|:--|:--|
+| 🚜 | **GSM-enabled Smart Agro Pump** | Mellapudi (turmeric farms) | Farmers switch irrigation pumps on and off, or set a timer, by SMS, and get an alert when power is off, so no night walks to the fields |
+| 📢 | **Smart Market Yard Boards** | Duggirala (WiFi / Bluetooth), Tenali (GSM) | LED scroll boards show the day's commodity prices in Telugu, so farmers know fair prices before they sell |
+| ❤️ | **Smart Cardiac Monitoring** | PHCs at Tadepalli and Nuttakki | 12-parameter ECG with PC link and electronic health records, so city cardiologists can advise village PHC doctors remotely |
+| 🏫 | **Smart School** | Mellapudi primary school | WiFi LED board for school notices and values messages |
+
+📄 **[Read the full report: M2M SCADA Makes Villages Smart (PDF)](docs/M2M_SCADA_Makes_Villages_Smart.pdf)**
+
+</div>
 
 ---
 

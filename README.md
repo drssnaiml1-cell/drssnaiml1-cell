@@ -412,10 +412,10 @@ He is equally committed to developing the next generation of researchers. He cur
   <a href="https://q1.algoprofessor.com/"><img src="assets/platforms/q1.svg?v=20261216g" width="205" alt="Q1 Research: Research Paper Agent and end-to-end support for Q1 SCI papers, from training to submission."></a>
   <a href="https://campus.algoprofessor.com/"><img src="assets/platforms/campus.svg?v=20261216g" width="205" alt="AlgoProfessor Campus: Design, training, research and consultancy for universities and startups, built for 2026–2035 skills."></a>
   <a href="https://products.algoprofessor.com/"><img src="assets/platforms/products.svg?v=20261216g" width="205" alt="Products: Our product portfolio: QuantOracle, healthcare imaging, university ERP, advertising and AI websites."></a><br>
-  <a href="https://quant.algoprofessor.com/"><img src="assets/platforms/quant.svg?v=20261221a" width="205" alt="QuantOracle™: Dr S Satyanarayana's AI forecasting platform with CoreSignal™ and AlphaEdge™ for NIFTY, BANKNIFTY, NSE stocks."></a>
+  <a href="https://quant.algoprofessor.com/"><img src="assets/platforms/quant.svg?v=20261216g" width="205" alt="QuantOracle™: Dr S Satyanarayana's AI forecasting platform with CoreSignal™ and AlphaEdge™ for NIFTY, BANKNIFTY, NSE stocks."></a>
   <a href="https://algocrewos.algoprofessor.com/"><img src="assets/platforms/algocrewos.svg?v=20261216g" width="205" alt="AlgoCrew OS: Our agentic workflow product for software companies, with a live multi-agent simulation."></a>
   <a href="https://aisecurity.algoprofessor.com/"><img src="assets/platforms/aisecurity.svg?v=20261216g" width="205" alt="AI Security: Enterprise AI security and AI supply-chain assurance, grounded in our security research."></a>
-  <a href="https://kritios.algoprofessor.com/"><img src="assets/platforms/kritios.svg?v=20261216g" width="205" alt="Kritios: A new AlgoProfessor platform. Visit the site for details."></a><br>
+  <a href="https://kritios.algoprofessor.com/"><img src="assets/platforms/kritios.svg?v=20261221a" width="205" alt="KritiOS: Agentic project ERP: nine AI agents take UG, PG and PhD projects from title to final grade in 12 weeks."></a><br>
   <a href="https://www.research.algoprofessor.com/"><img src="assets/platforms/research.svg?v=20261216g" width="205" alt="Research &amp; Careers: MS, Ph.D. and post-doc admission consulting for top-ranked universities, plus careers at AlgoProfessor."></a>
   <a href="https://publications.algoprofessor.com/"><img src="assets/platforms/publications.svg?v=20261216g" width="205" alt="Publications: Books in emerging technologies with ISBN, plus journals. Founded in 1982 as Satyans Publications."></a>
   <a href="https://policies.algoprofessor.com/"><img src="assets/platforms/policies.svg?v=20261216g" width="205" alt="Education Policies: Our education policy proposals: the NEP 2020 Learn-Build model and the Campus framework."></a>
@@ -424,6 +424,29 @@ He is equally committed to developing the next generation of researchers. He cur
 <!-- PLATFORMS:END -->
 
 <p align="center"><sub>Trading platforms and courses are educational and non-advisory. Not a SEBI-registered analyst; no buy or sell recommendations.</sub></p>
+
+### 🎓 Innovation Product: KritiOS
+
+<div align="center">
+
+**KritiOS, an agentic student-project ERP conceived and built by Dr S Satyanarayana**<br>
+<sub>A crew of nine AI agents takes every UG, PG and PhD project from title to final grade in 12 weeks · <a href="https://kritios.algoprofessor.com/">kritios.algoprofessor.com</a></sub>
+
+</div>
+
+| | Stage | Agents | What happens |
+|:--:|:--|:--|:--|
+| 🗺️ | **Plan** | YOJANA | Turns the project title into a 12-week plan, one milestone per week |
+| 🔨 | **Build** | SANDESH | Weekly reminders keep students on track |
+| ✅ | **Verify** | SETU, SHODH, PARIKSHA | Checks GitHub work, citations (via Crossref) and each week's module |
+| 👩‍🏫 | **Review** | Supervisors and panels | Humans accept each week; agents only advise |
+| 🏅 | **Grade** | GANAK, DARPAN | Suggests marks on a 100-mark rubric with analytics; panels and admins approve final results |
+
+<p align="center"><sub>Audit ledger and role-based access · For individual scholars, departments and whole campuses</sub></p>
+
+<p align="center">
+  <a href="https://kritios.algoprofessor.com/"><img src="https://img.shields.io/badge/Explore-KritiOS-0B1F3A?style=for-the-badge&labelColor=B8932E" alt="Explore KritiOS"></a>
+</p>
 
 ### 💹 Innovation Product: QuantOracle™
 

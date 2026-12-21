@@ -18,7 +18,7 @@ P = [  # slug, category, colour, name, description lines, shown address, link
     ("quant", "INNOVATION PRODUCT", NAVY, "QuantOracle™", ["Dr S Satyanarayana's AI", "forecasting platform with", "CoreSignal™ and AlphaEdge™ for", "NIFTY, BANKNIFTY, NSE stocks."]),
     ("algocrewos", "PRODUCTS", NAVY, "AlgoCrew OS", ["Our agentic workflow", "product for software", "companies, with a live", "multi-agent simulation."]),
     ("aisecurity", "SERVICES", NAVY, "AI Security", ["Enterprise AI security and AI", "supply-chain assurance,", "grounded in our security", "research."]),
-    ("kritios", "PLATFORM", NAVY, "Kritios", ["A new AlgoProfessor", "platform. Visit the site", "for details."]),
+    ("kritios", "INNOVATION PRODUCT", NAVY, "KritiOS", ["Agentic project ERP: nine", "AI agents take UG, PG and", "PhD projects from title to", "final grade in 12 weeks."]),
     ("research", "RESEARCH", TEAL, "Research & Careers", ["MS, Ph.D. and post-doc", "admission consulting for", "top-ranked universities, plus", "careers at AlgoProfessor."], "research.algoprofessor.com", "https://www.research.algoprofessor.com/"),
     ("publications", "PUBLISH", TEAL, "Publications", ["Books in emerging", "technologies with ISBN, plus", "journals. Founded in 1982", "as Satyans Publications."]),
     ("policies", "POLICY", TEAL, "Education Policies", ["Our education policy", "proposals: the NEP 2020", "Learn-Build model and the", "Campus framework."]),

@@ -632,7 +632,7 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 ---
 
 <!-- ============================ TALKS ============================ -->
-## 🎤 Invited Talks & Workshops
+## 🎤 Endowment Lectures & Invited Talks
 
 <p align="center">
   <img src="assets/talks.svg?v=20261219d" alt="Invited talks. Left: Faculty Development Programme, Session 2, JB Institute of Engineering and Technology, Hyderabad, on Machine Learning and Generative AI Techniques for Health Care Innovation. Top right: Dr S Satyanarayana felicitated with a memento at the JBIET FDP. Middle left: Dr S Satyanarayana teaching Detection of Diabetic Retinopathy using Deep Learning Approaches, Malla Reddy University, 13 September 2025. Middle right: Dr S Satyanarayana presenting Strategic Research Paper Writing, a comprehensive guide for Nature and IEEE Transactions, 20 November 2025. Bottom: felicitated at the Healthcare AI Seminar, Malla Reddy University" width="100%">
@@ -644,13 +644,18 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 
 <div align="center">
 
-| | Talk | Host |
-|:--:|:--|:--|
-| 🩺 | **Generative AI Techniques in Health Care and Teaching Strategies for AI in Health Care Courses**<br><sub>FDP on Machine Learning and Generative AI Techniques for Health Care Innovation, Session 2 · Felicitated with a memento</sub> | JB Institute of Engineering & Technology (UGC Autonomous), Hyderabad |
-| 👁️ | **Detection of Diabetic Retinopathy using Deep Learning Approaches**<br><sub>Project session · 13 September 2025</sub> | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
-| ✍️ | **Strategic Research Paper Writing: A Comprehensive Guide for Nature & IEEE Transactions**<br><sub>20 November 2025</sub> | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
-| 🏥 | **Healthcare AI Seminar**<br><sub>#MRUHealthcareAI · Felicitated</sub> | Malla Reddy University, Hyderabad |
-| 📈 | **Dynamic Deep Reinforcement Learning Social Algo Trading Strategies**<br><sub>Late Sri M. Madan Mohan 18th Memorial Lecture, 24 October 2021 · Letter of appreciation</sub> | IETE Hyderabad Centre (The Institution of Electronics and Telecommunication Engineers) |
+| Date | Talk | Type | Host |
+|:--:|:--|:--|:--|
+| 20 Nov 2025 | ✍️ **Strategic Research Paper Writing: A Comprehensive Guide for Nature & IEEE Transactions** | Invited Talk | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
+| 13 Sep 2025 | 👁️ **Detection of Diabetic Retinopathy using Deep Learning Approaches** | Project Session | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
+| 15 Jun 2025 | 🩺 **ML & Generative AI Techniques for Health Care Innovation**<br><sub>Session 2: Generative AI Techniques in Health Care and Teaching Strategies for AI in Health Care Courses · Felicitated with a memento</sub> | Distinguished Speaker, FDP | JB Institute of Engineering & Technology (JBIET, UGC Autonomous), Hyderabad |
+| 27–28 Dec 2023 | 🤖 **Machine Learning and its Applications** | Invited FDP Talk | Malla Reddy University (MRU), Hyderabad |
+| 20 Dec 2023 | 🩻 **Clinical Machine Learning** | Invited FDP Talk | MRUAS |
+| 15 Jul 2023 | 📑 **Writing Research Projects & Its Evaluations** | Invited Research Projects Talk | Malla Reddy University (MRU), Hyderabad |
+| 9–11 Feb 2023 | 🧠 **Deep Learning and its Applications** | Invited FDP Talk | Malla Reddy University (MRU), Hyderabad |
+| 17–18 Feb 2022 | 📐 **Panoramic Innovations on Geometrical & Mathematical Intuitions on Machine Learning Algorithms** | Invited Talk, ICMRSH-2022 | VVIT, Guntur |
+| 24 Oct 2021 | 📈 **Dynamic Deep Reinforcement Learning Social Algo Trading Strategies**<br><sub>Late Sri M. Madan Mohan 18th Memorial Lecture · Letter of appreciation</sub> | Distinguished Speaker, Endowment Lecture | IETE Hyderabad Centre (The Institution of Electronics and Telecommunication Engineers) |
+| | 🏥 **Healthcare AI Seminar**<br><sub>#MRUHealthcareAI · Felicitated</sub> | Seminar | Malla Reddy University, Hyderabad |
 
 </div>
 

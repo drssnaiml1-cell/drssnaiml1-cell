@@ -677,6 +677,11 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
   <img src="assets/fellowship.svg?v=20261222a" alt="Post-Doctoral Fellowship, Srinivas University, Mangaluru, December 2023 to December 2024. Left: Dr S Satyanarayana presenting the research. Centre: at the Post-Doctoral Fellowship presentation. Right: the Post Doctoral Fellow Certificate, mentored by Dr Krishna Prasad K. Topic: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models" width="100%">
 </p>
 
+<p align="center">
+  <a href="assets/pdf-fellow-certificate.jpg"><img src="assets/pdf-fellow-certificate.jpg?v=20261222a" alt="Post Doctoral Fellow Certificate, Srinivas University, Mangaluru: Dr Satyanarayana S completed the Post Doctoral Fellow Certificate Programme in Computer Science and Engineering under the mentorship of Dr Krishna Prasad K, 10 December 2023 to 10 December 2024, titled AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models, with two papers published" width="460"></a>
+  <br><sub><b>Post Doctoral Fellow Certificate</b> · Srinivas University, Mangaluru · CSE (AI &amp; ML) · 10 Dec 2023 to 10 Dec 2024 · <i>click to enlarge</i></sub>
+</p>
+
 <div align="center">
 
 | | Credential |

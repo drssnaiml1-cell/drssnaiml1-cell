@@ -674,14 +674,14 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 ## 🎓 Credentials & Fellowship
 
 <p align="center">
-  <img src="assets/fellowship.svg?v=20261216f" alt="Post-Doctoral Fellowship, Srinivas University, Mangaluru, December 2024. Left: Dr S Satyanarayana presenting the research. Right: at the Post-Doctoral Fellowship presentation. Topic: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models" width="100%">
+  <img src="assets/fellowship.svg?v=20261222a" alt="Post-Doctoral Fellowship, Srinivas University, Mangaluru, December 2023 to December 2024. Left: Dr S Satyanarayana presenting the research. Centre: at the Post-Doctoral Fellowship presentation. Right: the Post Doctoral Fellow Certificate, mentored by Dr Krishna Prasad K. Topic: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models" width="100%">
 </p>
 
 <div align="center">
 
 | | Credential |
 |:--:|:--|
-| 🧠 | **Post-Doctoral Fellowship**, AI & ML, Srinivas University |
+| 🧠 | **Post-Doctoral Fellowship**, AI & ML, Srinivas University, Mangaluru<br><sub>Dec 2023 to Dec 2024 · Mentor: Dr. Krishna Prasad K · Thesis: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis (DNN-POA and MS-TFN-EEFO) · Two papers published</sub> |
 | 🎓 | **Ph.D.**, Computational Graph Machine Learning Algorithms, Dravidian University |
 | 🎓 | **Ph.D.**, Computational Artificial Intelligence, Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |

@@ -680,12 +680,11 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 <div align="center">
 <table>
 <tr>
-<td align="center" width="33%"><a href="assets/pdf-fellow-certificate.jpg"><img src="assets/pdf-fellow-certificate.jpg?v=20261222a" alt="Post Doctoral Fellow Certificate, Srinivas University, Mangaluru, 10 December 2023 to 10 December 2024, under the mentorship of Dr Krishna Prasad K, with two papers published" width="100%"></a><br><sub><b>Post Doctoral Fellow Certificate</b></sub></td>
-<td align="center" width="33%"><a href="assets/pdf-thesis-cover.jpg"><img src="assets/pdf-thesis-cover.jpg?v=20261222a" alt="Hardbound cover of the post-doctoral thesis AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models, Srinivas University, December 2024" width="100%"></a><br><sub><b>Thesis, hardbound cover</b></sub></td>
-<td align="center" width="33%"><a href="assets/pdf-thesis-title.jpg"><img src="assets/pdf-thesis-title.jpg?v=20261222a" alt="Title page of the post-doctoral thesis, submitted in partial fulfilment of the requirements for the Post-Doctoral Fellow Certificate by Dr Satyanarayana S PhD, Department of Computer Science and Engineering, under Dr Krishna Prasad PhD, PDF, Srinivas University, Mukka, Mangaluru, December 2024" width="100%"></a><br><sub><b>Thesis, title page</b></sub></td>
+<td align="center" width="50%"><a href="assets/pdf-thesis-cover.jpg"><img src="assets/pdf-thesis-cover.jpg?v=20261222a" alt="Hardbound cover of the post-doctoral thesis AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models, Srinivas University, December 2024" width="100%"></a><br><sub><b>Thesis, hardbound cover</b></sub></td>
+<td align="center" width="50%"><a href="assets/pdf-thesis-title.jpg"><img src="assets/pdf-thesis-title.jpg?v=20261222a" alt="Title page of the post-doctoral thesis, submitted in partial fulfilment of the requirements for the Post-Doctoral Fellow Certificate by Dr Satyanarayana S PhD, Department of Computer Science and Engineering, under Dr Krishna Prasad PhD, PDF, Srinivas University, Mukka, Mangaluru, December 2024" width="100%"></a><br><sub><b>Thesis, title page</b></sub></td>
 </tr>
 </table>
-<sub>Srinivas University, Mangaluru · CSE (AI &amp; ML) · 10 Dec 2023 to 10 Dec 2024 · <i>click any image to enlarge</i></sub>
+<sub><b>Post-Doctoral Thesis</b> · Srinivas University, Mangaluru · CSE (AI &amp; ML) · December 2024 · <i>click to enlarge</i></sub>
 </div>
 
 <div align="center">

@@ -647,8 +647,8 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 | | Talk | Host |
 |:--:|:--|:--|
 | 🩺 | **Generative AI Techniques in Health Care and Teaching Strategies for AI in Health Care Courses**<br><sub>FDP on Machine Learning and Generative AI Techniques for Health Care Innovation, Session 2 · Felicitated with a memento</sub> | JB Institute of Engineering & Technology (UGC Autonomous), Hyderabad |
-| 👁️ | **Detection of Diabetic Retinopathy using Deep Learning Approaches**<br><sub>Project session · 13 September 2025</sub> | Department of CSE, Malla Reddy University, Hyderabad |
-| ✍️ | **Strategic Research Paper Writing: A Comprehensive Guide for Nature & IEEE Transactions**<br><sub>20 November 2025</sub> | Department of AI & ML, Malla Reddy University, Hyderabad |
+| 👁️ | **Detection of Diabetic Retinopathy using Deep Learning Approaches**<br><sub>Project session · 13 September 2025</sub> | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
+| ✍️ | **Strategic Research Paper Writing: A Comprehensive Guide for Nature & IEEE Transactions**<br><sub>20 November 2025</sub> | Department of CSE (AI & ML), Malla Reddy University, Hyderabad |
 | 🏥 | **Healthcare AI Seminar**<br><sub>#MRUHealthcareAI · Felicitated</sub> | Malla Reddy University, Hyderabad |
 | 📈 | **Dynamic Deep Reinforcement Learning Social Algo Trading Strategies**<br><sub>Late Sri M. Madan Mohan 18th Memorial Lecture, 24 October 2021 · Letter of appreciation</sub> | IETE Hyderabad Centre (The Institution of Electronics and Telecommunication Engineers) |
 

@@ -681,7 +681,7 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 <table>
 <tr>
 <td align="center" width="50%"><a href="assets/pdf-thesis-cover.jpg"><img src="assets/pdf-thesis-cover.jpg?v=20261222a" alt="Hardbound cover of the post-doctoral thesis AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis: DNN-POA and MS-TFN-EEFO Models, Srinivas University, December 2024" width="100%"></a><br><sub><b>Thesis, hardbound cover</b></sub></td>
-<td align="center" width="50%"><a href="assets/pdf-thesis-title.jpg"><img src="assets/pdf-thesis-title.jpg?v=20261222b" alt="Title page of the post-doctoral thesis, submitted in partial fulfilment of the requirements for the Post-Doctoral Fellow Certificate by Dr Satyanarayana S PhD, Department of Computer Science and Engineering, under Dr Krishna Prasad PhD, PDF, Srinivas University, Mukka, Mangaluru, December 2024" width="100%"></a><br><sub><b>Thesis, title page</b></sub></td>
+<td align="center" width="50%"><a href="assets/pdf-thesis-title.png"><img src="assets/pdf-thesis-title.png?v=20261222c" alt="Title page of the post-doctoral thesis, submitted in partial fulfilment of the requirements for the Post-Doctoral Fellow Certificate by Dr Satyanarayana S PhD, Department of Computer Science and Engineering, under Dr Krishna Prasad PhD, PDF, Srinivas University, Mukka, Mangaluru, December 2024" width="100%"></a><br><sub><b>Thesis, title page</b></sub></td>
 </tr>
 </table>
 <sub><b>Post-Doctoral Thesis</b> · Srinivas University, Mangaluru · CSE (AI &amp; ML) · December 2024 · <i>click to enlarge</i></sub>

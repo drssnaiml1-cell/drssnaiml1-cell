@@ -696,9 +696,27 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 | 🎓 | **Ph.D.**, Computational Artificial Intelligence, Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |
 | 📊 | **SAS Certified**, SAS Institute |
-| 🏅 | **FARSC**, Fellow of Association of Research Society in Computing, USA |
 | 🔍 | **Project Reviewer**, Machine Learning and Natural Language Processing (NLP) projects, DST-SERB, Government of India |
-| 📝 | **Reviewer, Q1 Journals**:<br>• *Journal of Big Data*<br>• *Biomedical Signal Processing and Control*<br>• *PLOS ONE*<br>• *IEEE Transactions on Intelligent Transportation Systems*<br>• *IEEE Internet of Things Journal* |
+
+</div>
+
+<br>
+
+### 🏆 Awards, Memberships & Editorial Roles
+
+<div align="center">
+
+| S.No. | Award / Recognition | Details |
+|:--:|:--|:--|
+| 1 | 🏅 **Fellow, Association of Research Society in Computing (FARSC)**, USA | Membership ID: #MEM_52737aa81aaf9 |
+| 2 | 🌏 **Member, International Association of Engineers (IAENG)**, Hong Kong | Member No.: 524417 |
+| 3 | ⭐ **Senior Member, International Association of Computer Science and Information Technology (IACSIT)**, Singapore | Member No.: 80343216 |
+| 4 | 🌐 **Member, South Asia Institute of Science and Engineering (SAISE)** | Member No.: 20140218010 |
+| 5 | ✒️ **Academic Editor, *PLOS ONE*** | [journals.plos.org/plosone](https://journals.plos.org/plosone/) |
+| 6 | 📝 **Reviewer, *Journal of Big Data*** (Springer Open) | [journalofbigdata.springeropen.com](https://journalofbigdata.springeropen.com/) |
+| 7 | 📝 **Reviewer, *Biomedical Signal Processing and Control*** (Elsevier) | [sciencedirect.com](https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control) |
+| 8 | 📝 **Reviewer, *IEEE Internet of Things Journal*** | [IEEE Xplore](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907) |
+| 9 | 📝 **Reviewer, *IEEE Transactions on Intelligent Transportation Systems*** | [IEEE Xplore](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979) |
 
 </div>
 

@@ -686,7 +686,7 @@ As head of KL University's **Faculty of Internet of Things** (2017), led the uni
 
 | | Credential |
 |:--:|:--|
-| 🧠 | **Post-Doctoral Fellowship**, ${\color{#B8932E}\textbf{CSE (AI \& ML), Srinivas University, Mangaluru}}$<br><sub>Dec 2023 to Dec 2024 · Mentor: Dr. Krishna Prasad K · Thesis: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis (DNN-POA and MS-TFN-EEFO) · Two papers published</sub> |
+| 🧠 | **Post-Doctoral Fellowship**, ${\color{#B8932E}\textbf{CSE (AI }\mathbf{\And}\textbf{ ML), Srinivas University, Mangaluru}}$<br><sub>Dec 2023 to Dec 2024 · Mentor: Dr. Krishna Prasad K · Thesis: AI-Based Hybrid Framework for Chronic Kidney Disease Diagnosis (DNN-POA and MS-TFN-EEFO) · Two papers published</sub> |
 | 🎓 | **Ph.D.**, Computational Graph Machine Learning Algorithms, Dravidian University |
 | 🎓 | **Ph.D.**, Computational Artificial Intelligence, Capitol University, 2008 |
 | 💻 | **M.Tech**, Computer Science and Engineering, Acharya Nagarjuna University |

@@ -2,6 +2,10 @@
   <img src="assets/header.svg?v=20261119e" alt="Dr S Satyanarayana Ph.D., PDF(AI), FARSC, International Postdoctoral Research Co-Supervisor, NYUST (YunTech) and NKUST, Taiwan: Agentic AI Scientist, Founder and CEO of AlgoProfessor, Creator of AlgoLang" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.algoprofessor.com/"><img src="assets/algoprofessor-ceo-banner.jpg" alt="AlgoProfessor AI R&amp;D Solutions: AI for a Smarter Tomorrow. Dr. S. Satyanarayana, Ph.D., PDF (AI), Founder, CEO and Chief Agentic AI Scientist. www.algoprofessor.com, ceo@algoprofessor.com" width="100%"></a>
+</p>
+
 <p align="center"><b>International Postdoctoral Research Co-Supervisor</b><br>NYUST (YunTech) &amp; NKUST, Taiwan<br>📧 Email: <a href="mailto:ceo@algoprofessor.com">ceo@algoprofessor.com</a></p>
 
 <h3 align="center">Ph.D., PDF (AI), FARSC · Hyderabad, India · 75+ SCI/Scopus/IEEE Publications · 11+ Patents · 11 Books</h3>
